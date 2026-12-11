@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ace Apps — Websites and apps for small businesses, plus RigRoute, Dispatch and more</title>
-<meta name="description" content="Ace Apps builds RigRoute, a free truck-safe GPS, runs a Dispatch service for owner-operators, licenses a white-label car service app to livery bases, and makes EdgePro, a sports research desk.">
+<title>Ace Apps — Websites, apps, and RigRoute GPS + Dispatch</title>
+<meta name="description" content="Ace Apps builds RigRoute: free truck-safe GPS and RigRoute Dispatch for owner-operators. 5% of linehaul, no upfront fee, no lock-in, and you approve every load. Plus websites, a branded car service app, and EdgePro.">
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#0b0b0c">
 <style>
@@ -195,15 +195,55 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 .cur.on span{transform:scale(1)}
 .cur.big span{width:84px;height:84px;left:-42px;top:-42px;font-size:14px}
 @media(prefers-reduced-motion:reduce){.hx h1 .ln>span,.hx .lead,.hx .cta,.hx .chips,.hobj,.hobj .bob,.mq .mt{animation:none!important}.panel{position:relative;min-height:0}.ribbon path{stroke-dasharray:none!important}}
+.dshort{display:none}
+@media(max-width:979px){.dlong{display:none}.dshort{display:inline}}
+html{scroll-padding-top:80px}
+#dispatch,#rigroute,#get-dispatched,#websites{scroll-margin-top:80px}
+.terms{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 8px}
+.terms li{padding:7px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 65%,#2a2a2d);background:rgba(0,0,0,.35);color:#fff;font-size:13px;font-weight:700;line-height:1.3}
+.proj a:not(.btn){color:var(--c);font-weight:700;text-underline-offset:3px}
+.call{margin:14px 0 0;color:var(--mu);font-size:15px}
+.call a,.fine a,.bd a{font-weight:800}
+.intake{position:relative;margin-top:8px;border:1px solid rgba(255,176,32,.5);border-radius:28px;padding:22px 18px 20px;background:radial-gradient(520px 220px at 0% 0%,rgba(255,176,32,.18),transparent 62%),#0f0f10;box-shadow:0 30px 80px -36px rgba(255,176,32,.55)}
+.intake-top h3{font-family:var(--d);font-weight:900;font-size:clamp(32px,5vw,48px);letter-spacing:-.04em;line-height:.95;margin:0 0 8px}
+.intake-top p{color:var(--mu);margin:0;max-width:40em}
+.packet-label{margin:18px 0 8px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffb020}
+.packet{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 16px}
+.packet li{padding:6px 10px;border-radius:999px;background:#1a1a1c;border:1px solid #2a2a2d;color:#d7d7db;font-size:13px;font-weight:600}
+.intake form,.intake{display:block}
+#carrier{display:block}
+#carrier-fields,#carrier-done{display:grid;gap:12px}
+.grid2{display:grid;gap:12px;min-width:0}.grid2>*{min-width:0}
+@media(min-width:720px){.grid2{grid-template-columns:1fr 1fr}.intake{padding:28px 28px 24px}}
+.intake label{display:grid;gap:6px;font-size:13px;font-weight:700}
+.intake .opt{font-weight:600;color:var(--mu)}
+.intake input,.intake select,.intake textarea{width:100%;color:#fff;background:#141416;border:1px solid #2a2a2d;border-radius:12px;padding:12px 12px;font-size:16px;line-height:1.4}
+.intake textarea{resize:vertical;min-height:96px}
+.intake select{color-scheme:dark}
+.intake input:focus,.intake select:focus,.intake textarea:focus{outline:2px solid #ffb020;outline-offset:1px;border-color:transparent}
+.intake .btn{width:100%;margin-top:4px}
+@media(min-width:720px){.intake .btn{width:auto}}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.form-status{min-height:1.3em;margin:0;color:#d7d7db;font-size:15px}
+.form-status.bad{color:#ffb4a8}
+.fallback{display:grid;gap:10px;padding:14px;border-radius:16px;background:rgba(255,176,32,.08);border:1px solid rgba(255,176,32,.4)}
+.fallback p{margin:0;color:#f4f4f5}
+.fallback[hidden],#carrier-done[hidden],#otherWrap[hidden],#carrier-fields[hidden]{display:none}
+.done h3{font-family:var(--d);font-weight:900;font-size:clamp(36px,6vw,56px);letter-spacing:-.04em;line-height:.95;margin:0}
+.done p{margin:0;color:#d7d7db;font-size:17px;max-width:38em}
+.fine{margin:0;color:var(--mu);font-size:14px}
+.textbtn{justify-self:start;background:none;border:0;color:#ffb020;font-weight:800;padding:8px 0;cursor:pointer;font-size:15px}
+.intake .cta{margin-top:4px}
 </style>
 <link rel="stylesheet" href="assets/styles.css">
 <script defer src="assets/motion.js"></script>
 <script defer src="assets/styles.js"></script>
+<script defer src="assets/dispatch-intake.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Main"><div class="w"><a class="logo" href="#top">Ace<b>.</b>Apps</a>
-<ul class="pnav"><li><a href="#websites">Websites</a></li><li><a href="#rigroute">RigRoute</a></li><li><a href="#dispatch">Dispatch</a></li><li><a href="#carservice">Car<span class="lg"> Service</span></a></li><li><a href="#edgepro">EdgePro</a></li><li><a class="btn b1 sm" data-magnet="0.25" href="#contact">Contact</a></li></ul></div></nav>
+<ul class="pnav"><li><a href="#websites">Websites</a></li><li><a href="#rigroute">RigRoute</a></li><li><a href="#dispatch"><span class="dlong">RigRoute Dispatch</span><span class="dshort">Dispatch</span></a></li><li><a href="#carservice">Car<span class="lg"> Service</span></a></li><li><a href="#edgepro">EdgePro</a></li><li><a class="btn b1 sm" data-magnet="0.25" href="#contact">Contact</a></li></ul></div></nav>
 <main id="main">
 <header class="hx" id="top" data-ribbon-scope>
 <svg class="ribbon" data-ribbon data-ribbon-intro viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path pathLength="1" d="M-80 210 C 220 60, 420 420, 640 300 S 980 40, 1120 260 S 1180 700, 900 640 S 600 860, 860 980" stroke="#06c167" stroke-width="64" opacity=".9"/></svg>
@@ -221,11 +261,11 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 <div class="w">
 <div class="tagrow"><span class="tag"><span class="dot" aria-hidden="true"></span>Ace Apps · Studio for websites, apps &amp; products</span><span>Taking new projects</span></div>
 <h1><span class="ln"><span style="--i:0">Websites</span></span><span class="ln"><span style="--i:1">&amp; apps that</span></span><span class="ln"><span style="--i:2" class="ser">feel alive.</span></span></h1>
-<p class="lead">Ace Apps designs and builds fast, mobile-first <b style="color:#fff">websites and web apps</b> with motion that makes people stop scrolling. We also build <b style="color:#fff">RigRoute</b>, a free truck-safe GPS, run a <b style="color:#fff">Dispatch</b> service for owner-operators, license a <b style="color:#fff">branded car service app</b>, and make <b style="color:#fff">EdgePro</b>, a sports research desk.</p>
-<div class="chips"><a href="#websites">🌐 Websites</a><a href="#rigroute">🚚 RigRoute</a><a href="#dispatch">📋 Dispatch</a><a href="#carservice">🚘 Car Service</a><a href="#edgepro">📊 EdgePro</a></div>
-<div class="cta"><a class="btn b1 big" data-magnet href="#websites">See website work →</a><a class="btn b2 big" data-magnet href="https://ace9x.github.io/truckers-gps/">Open RigRoute</a></div>
+<p class="lead">Ace Apps designs and builds fast, mobile-first <b style="color:#fff">websites and web apps</b> with motion that makes people stop scrolling. We also build <b style="color:#fff">RigRoute</b> — free truck-safe GPS and <b style="color:#fff">RigRoute Dispatch</b> in one system — license a <b style="color:#fff">branded car service app</b>, and make <b style="color:#fff">EdgePro</b>, a sports research desk.</p>
+<div class="chips"><a href="#websites">🌐 Websites</a><a href="#rigroute">🚚 RigRoute GPS</a><a href="#dispatch">📋 RigRoute Dispatch</a><a href="#carservice">🚘 Car Service</a><a href="#edgepro">📊 EdgePro</a></div>
+<div class="cta"><a class="btn b1 big" data-magnet href="#websites">See website work →</a><a class="btn b2 big" data-magnet href="https://ace9x.github.io/truckers-gps/">Open free RigRoute GPS</a></div>
 </div></header>
-<div class="mqw" style="overflow:hidden;padding:14px 0 10px;background:var(--ink)"><p class="sr">Websites, web apps, mobile, motion, RigRoute, Dispatch, EdgePro</p><div class="mq" data-marquee="1.3" aria-hidden="true"><div class="mt"><span aria-hidden="true">Websites <i>✦</i></span><span aria-hidden="true">Web apps <i>✦</i></span><span aria-hidden="true">Mobile <i>✦</i></span><span aria-hidden="true">Motion <i>✦</i></span><span aria-hidden="true">RigRoute <i>✦</i></span><span aria-hidden="true">Dispatch <i>✦</i></span><span aria-hidden="true">EdgePro <i>✦</i></span></div></div></div>
+<div class="mqw" style="overflow:hidden;padding:14px 0 10px;background:var(--ink)"><p class="sr">Websites, web apps, mobile, motion, RigRoute GPS, RigRoute Dispatch, EdgePro</p><div class="mq" data-marquee="1.3" aria-hidden="true"><div class="mt"><span aria-hidden="true">Websites <i>✦</i></span><span aria-hidden="true">Web apps <i>✦</i></span><span aria-hidden="true">Mobile <i>✦</i></span><span aria-hidden="true">Motion <i>✦</i></span><span aria-hidden="true">RigRoute GPS <i>✦</i></span><span aria-hidden="true">RigRoute Dispatch <i>✦</i></span><span aria-hidden="true">EdgePro <i>✦</i></span></div></div></div>
 
 <section class="svc" id="services" aria-labelledby="svc-t">
 <div class="svc-h"><div class="w"><p class="kick">What we do</p><h2 id="svc-t" data-split>Four ways we <span class="ser" style="color:var(--lime)">build.</span></h2></div></div>
@@ -282,8 +322,8 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 
 <section id="vision"><div class="w"><p class="kick rv">Our mission</p><h2 class="rv">Build apps. Show our work. Help others.</h2>
 <p class="vp rv" style="max-width:46em">Ace Apps builds websites and apps for small businesses, plus practical tools for truck drivers, car service bases and the people who keep transport moving. Every product is shown working in public.</p><p class="kick rv" style="margin-top:36px">Our vision</p><h3 class="rv" style="font-size:clamp(24px,3.5vw,36px);letter-spacing:-.03em">Tools for drivers and transport businesses, run by AI.</h3>
-<p class="vp rv" style="max-width:46em">Tools for drivers and transport businesses, run by AI. RigRoute keeps truck drivers on safe roads for free. The Dispatch service finds those drivers paying loads. The Car Service app gives livery bases their own branded rider, driver and dispatch apps. EdgePro applies the same research discipline to sports data. Ace Apps ships and tests all of it with an AI-run operations team, and the business pays for itself before it spends.</p>
-<div class="vgrid rv"><a class="vc" href="#websites"><span>Taking projects</span><b>Websites &amp; web apps</b></a><a class="vc" href="#rigroute"><span>Live</span><b>RigRoute</b></a><a class="vc" href="#dispatch"><span>Operating</span><b>Dispatch service</b></a><a class="vc" href="#carservice"><span>Live demo</span><b>Car Service app (white-label)</b></a><a class="vc" href="#edgepro"><span>In development</span><b>EdgePro</b></a><a class="vc" href="#office"><span>Running</span><b>AI-run office</b></a></div>
+<p class="vp rv" style="max-width:46em">Tools for drivers and transport businesses, run by AI. RigRoute is one system: free truck-safe GPS, plus RigRoute Dispatch to find paying loads. The Car Service app gives livery bases their own branded rider, driver and dispatch apps. EdgePro applies the same research discipline to sports data. Ace Apps ships and tests all of it with an AI-run operations team, and the business pays for itself before it spends.</p>
+<div class="vgrid rv"><a class="vc" href="#websites"><span>Taking projects</span><b>Websites &amp; web apps</b></a><a class="vc" href="#rigroute"><span>Live · free</span><b>RigRoute GPS</b></a><a class="vc" href="#dispatch"><span>Part of RigRoute</span><b>RigRoute Dispatch</b></a><a class="vc" href="#carservice"><span>Live demo</span><b>Car Service app (white-label)</b></a><a class="vc" href="#edgepro"><span>In development</span><b>EdgePro</b></a><a class="vc" href="#office"><span>Running</span><b>AI-run office</b></a></div>
 <div class="tr rv"><p>41 unique RigRoute devices on the first day of analytics (Nov 4, 2026)</p><p>48 questions asked to Ask RigRoute</p><p>4 products built; RigRoute live, car service app live as a demo</p><p>$0 raised; $0 product revenue; no paid ads</p></div></div></section>
 <section class="hub" id="connects" aria-labelledby="hub-t"><div class="w"><p class="kick">How it connects</p><h2 id="hub-t" data-split>One studio. <span class="ser" style="color:var(--lime)">Five</span> live products.</h2>
 <div class="hwrap" data-hub>
@@ -295,8 +335,8 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 <path class="hl" pathLength="1" d="M500 280 C 500 380, 500 440, 500 505"/></svg>
 <div class="hcore" aria-hidden="true">ACE</div>
 <a class="hn" href="#websites" style="--x:15%;--y:22%"><small>Taking projects</small><b>Websites &amp; apps</b><span>Sites with motion</span></a>
-<a class="hn" href="#rigroute" style="--x:85%;--y:20%"><small>Live · free</small><b>RigRoute</b><span>Truck-safe GPS</span></a>
-<a class="hn" href="#dispatch" style="--x:86%;--y:78%"><small>Operating</small><b>Dispatch</b><span>For owner-operators</span></a>
+<a class="hn" href="#rigroute" style="--x:85%;--y:20%"><small>Live · free</small><b>RigRoute GPS</b><span>Truck-safe routes</span></a>
+<a class="hn" href="#dispatch" style="--x:86%;--y:78%"><small>Part of RigRoute</small><b>Dispatch</b><span>5% of linehaul · you approve</span></a>
 <a class="hn" href="#carservice" style="--x:14%;--y:80%"><small>Live demo</small><b>Car Service app</b><span>White-label for bases</span></a>
 <a class="hn" href="#edgepro" style="--x:50%;--y:92%"><small>In development</small><b>EdgePro</b><span>Sports research desk</span></a>
 </div></div></section>
@@ -306,8 +346,9 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 <p class="vp rv">Truck-safe routes around low bridges, tight turns and no-truck streets, free in your phone's browser.</p>
 <ul class="feat rv"><li>Routes sized to your rig: height, weight, length and axles</li><li>Shared live hazards, with drivers voting still-there or gone</li><li>Hours-of-service helper (informational, not a certified ELD)</li><li>Ask RigRoute, an AI helper for road questions</li></ul>
 <p class="who rv"><b>For:</b> truck drivers, owner-operators and small fleets. No account, no download, $0.</p>
+<p class="who rv"><b>Same system:</b> <a href="#dispatch">RigRoute Dispatch</a> finds the loads when you want them. 5% of linehaul. You approve every load. The GPS stays free if you never dispatch.</p>
 <p class="who rv" style="border-color:#444"><b>Day one (Nov 4, 2026, our analytics):</b> 41 devices · 48 questions asked</p>
-<div class="cta rv"><a class="btn cbtn" href="https://ace9x.github.io/truckers-gps/">Start driving free →</a></div></div>
+<div class="cta rv"><a class="btn cbtn" href="https://ace9x.github.io/truckers-gps/">Start driving free →</a><a class="btn b2" href="#get-dispatched">Get dispatched →</a></div></div>
 <div class="vis rv"><div class="ph2"><img src="img/route.webp" width="420" height="908" loading="lazy" alt="RigRoute route planning sheet"></div></div>
 </div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"><details class="bd rv"><summary>Full breakdown: RigRoute</summary><div class="bdg">
 <div><h4>Problem</h4><p>Consumer GPS routes a 53-foot rig like a sedan: into low bridges, tight turns and no-truck streets. Truck tools are often paid, account-walled or bundled with heavy ELD suites.</p><h4>Who it's for</h4><p>Truck drivers, owner-operators and small fleets, starting in NYC and the Northeast.</p><h4>How it makes money</h4><p>Free for drivers. Planned: optional fleet/dispatcher pro tools (pricing not set).</p></div>
@@ -315,21 +356,91 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 <div><h4>Live today</h4><p>Live at ace9x.github.io/truckers-gps. Guest-only, free. 41 unique devices and 48 Ask RigRoute questions on the first day of analytics (Nov 4, 2026).</p><h4>Next (planned, no dates promised)</h4><ul><li>Optional pro tools for fleets and dispatchers once driver density justifies it</li><li>Self-hosted routing and map data for fleet-scale reliability</li><li>Metro-by-metro growth with opt-in area stats</li></ul></div></div></details></div></section>
 
 <section class="proj flip" id="dispatch" style="--c:#ffb020;--g:rgba(255,176,32,.35)"><div class="w pg">
-<div><p class="kick rv">02 · Dispatch · Service</p><h2 class="rv">Dispatch that keeps your truck loaded.</h2>
-<p class="vp rv">We find the loads, fight for the rate and handle the paperwork, so you just drive.</p>
-<ul class="feat rv"><li>Load finding matched to your lanes, equipment and schedule</li><li>Rate negotiation with brokers and shippers</li><li>Booking, appointments and daily schedules</li><li>Rate cons, BOLs, proof of delivery and invoicing handled</li></ul>
-<p class="who rv"><b>For:</b> owner-operators and small fleets.</p>
-<div class="cta rv"><a class="btn cbtn" href="mailto:tuprimo6@gmail.com?subject=Dispatch%20service">Get dispatched →</a></div></div>
-<div class="vis rv"><div class="flow" aria-label="How the dispatch service works">
+<div><p class="kick rv">02 · RigRoute · Dispatch</p><h2 class="rv">Dispatch that keeps your truck loaded.</h2>
+<p class="vp rv">RigRoute Dispatch sits with the free truck-safe GPS. We find the loads, fight for the rate and handle the paperwork, so you just drive.</p>
+<ul class="feat rv"><li>Load sourcing matched to your lanes, equipment and schedule</li><li>Broker and shipper rate negotiation</li><li>Booking, appointments and daily schedules</li><li>Rate cons, BOLs, proof of delivery, and invoicing or factoring paperwork</li></ul>
+<ul class="terms rv" aria-label="Dispatch terms"><li>5% of linehaul only</li><li>No forced dispatch</li><li>No upfront fees</li><li>No lock-in contract</li><li>You approve every load before booking</li></ul>
+<p class="who rv"><b>For:</b> owner-operators and small fleets running their own authority. The GPS stays free if you never take a dispatched load.</p>
+<div class="cta rv"><a class="btn cbtn" href="#get-dispatched">Get dispatched →</a><a class="btn b2" href="https://ace9x.github.io/truckers-gps/">Open free RigRoute GPS →</a></div>
+<p class="call rv">Or call <a href="tel:+19175734181">917-573-4181</a></p></div>
+<div class="vis rv"><div class="flow" aria-label="How RigRoute Dispatch works">
 <div class="step"><i>1</i><div><b>Tell us your truck and lanes</b><span>Equipment, home base, where you want to run</span></div></div>
 <div class="step"><i>2</i><div><b>We find and negotiate loads</b><span>Brokers and shippers, rate agreed before you roll</span></div></div>
-<div class="step"><i>3</i><div><b>You approve, we book</b><span>Rate con, pickup and delivery appointments</span></div></div>
-<div class="step"><i>4</i><div><b>Deliver, we bill</b><span>POD and invoice sent, paperwork filed</span></div></div>
+<div class="step"><i>3</i><div><b>You approve, we book</b><span>Nothing is booked until you say yes</span></div></div>
+<div class="step"><i>4</i><div><b>Deliver, we bill</b><span>Rate con, BOL, POD, invoice and factoring paperwork</span></div></div>
 </div></div>
-</div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"><details class="bd rv"><summary>Full breakdown: Dispatch service</summary><div class="bdg">
-<div><h4>Problem</h4><p>Owner-operators lose hours and margin finding loads, negotiating rates and chasing paperwork instead of driving.</p><h4>Who it's for</h4><p>Owner-operators and small fleets.</p><h4>How it makes money</h4><p>Dispatch fee per load. Market standard is 5–10% of linehaul (2026 market research); our rate is set per client. Revenue to date not stated.</p></div>
-<div><h4>How it works</h4><ul><li>Load finding matched to the driver&#x27;s lanes, equipment and schedule</li><li>Rate negotiation with brokers and shippers</li><li>Booking, appointments and daily schedules</li><li>Rate cons, BOLs, proof of delivery and invoicing</li></ul></div>
-<div><h4>Live today</h4><p>Ace Apps&#x27; dispatch service is open to new owner-operator and small-fleet clients.</p><h4>Next (planned, no dates promised)</h4><ul><li>Sign the first owner-operator dispatch clients</li><li>Productize dispatch workflows on top of the RigRoute driver network</li></ul></div></div></details></div></section>
+</div>
+<div class="w" id="get-dispatched">
+<form id="carrier" class="intake rv" novalidate>
+  <div class="intake-top">
+    <div>
+      <p class="kick">Carrier intake</p>
+      <h3>Tell us your truck and lanes</h3>
+      <p>We call or text you back. 5% of linehaul only. No upfront fee. No lock-in. You approve every load before we book it.</p>
+    </div>
+  </div>
+  <p class="packet-label">Carrier packet to have ready</p>
+  <ul class="packet">
+    <li>Active MC/DOT authority</li>
+    <li>Certificate of Insurance (COI)</li>
+    <li>Signed W-9</li>
+    <li>Notice of Assignment (NOA), if you factor</li>
+  </ul>
+  <div id="carrier-fields">
+    <div class="grid2">
+      <label>Driver / owner name<input name="name" required maxlength="120" autocomplete="name" placeholder="Name on the authority"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="40" autocomplete="tel" inputmode="tel" placeholder="917-555-0100"></label>
+    </div>
+    <div class="grid2">
+      <label>Email<input name="email" type="email" required maxlength="200" autocomplete="email" inputmode="email" placeholder="you@email.com"></label>
+      <label>MC / DOT #<input name="authority" required maxlength="40" autocomplete="off" placeholder="MC 123456 or DOT 1234567"></label>
+    </div>
+    <div class="grid2">
+      <label>Truck / equipment
+        <select name="equipment" required>
+          <option value="" selected disabled>Select equipment</option>
+          <option>Dry Van</option>
+          <option>Reefer</option>
+          <option>Flatbed</option>
+          <option>Box Truck</option>
+          <option>Hotshot</option>
+          <option>Step Deck</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Home base / state<input name="base" required maxlength="80" autocomplete="address-level1" placeholder="City, ST"></label>
+    </div>
+    <label id="otherWrap" hidden>If other, what do you run?<input name="equipmentOther" maxlength="80" autocomplete="off" placeholder="Power only, tanker, RGN…"></label>
+    <label>Preferred lanes<textarea name="lanes" required minlength="2" maxlength="600" rows="3" placeholder="NJ to GA, Midwest, anywhere east of the Mississippi"></textarea></label>
+    <label>Factoring company <span class="opt">(optional)</span><input name="factoring" maxlength="120" autocomplete="organization" placeholder="Leave blank if you don't factor"></label>
+    <label class="hp">Company website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <button class="btn cbtn" type="submit">Send my truck info</button>
+    <p id="carrier-status" class="form-status" role="status"></p>
+    <div id="carrier-fallback" class="fallback" hidden>
+      <p><b>That didn't reach our desk.</b> Your answers are still in the form. Email them, or call, so we don't miss you.</p>
+      <div class="cta">
+        <a class="btn cbtn" id="carrier-fallback-mail" href="mailto:adjrodriguez94@gmail.com?subject=RigRoute%20Dispatch%20intake">Email this intake</a>
+        <a class="btn b2" href="tel:+19175734181">Call 917-573-4181</a>
+      </div>
+    </div>
+    <p class="fine">Or <a id="carrier-mail-always" href="mailto:adjrodriguez94@gmail.com?subject=RigRoute%20Dispatch%20intake">email this intake</a> to adjrodriguez94@gmail.com, or call <a href="tel:+19175734181">917-573-4181</a>.</p>
+  </div>
+  <div id="carrier-done" class="done" hidden>
+    <h3>You're in.</h3>
+    <p id="carrier-done-copy"></p>
+    <div class="cta">
+      <a class="btn cbtn" href="tel:+19175734181">Call 917-573-4181</a>
+      <a class="btn b2" id="carrier-done-mail" href="mailto:adjrodriguez94@gmail.com?subject=RigRoute%20Dispatch%20intake">Email a copy</a>
+    </div>
+    <button type="button" class="textbtn" id="carrier-again">Send another truck</button>
+  </div>
+</form>
+</div>
+<div class="w"></div><div class="w"></div><div class="w"></div><div class="w"><details class="bd rv"><summary>Full breakdown: RigRoute Dispatch</summary><div class="bdg">
+<div><h4>The terms</h4><p>5% of linehaul only. No forced dispatch. No upfront fees. No lock-in contract. You approve every load before we book it. Free RigRoute GPS stays free if you never take a load.</p><h4>Who it's for</h4><p>Owner-operators and small fleets who want a dispatcher and still run their own authority.</p></div>
+<div><h4>What's included</h4><ul><li>Load sourcing matched to your lanes, equipment and schedule</li><li>Broker and shipper rate negotiation</li><li>Booking, appointments and daily schedules</li><li>Rate cons, BOLs and proof of delivery</li><li>Invoicing and factoring paperwork</li></ul></div>
+<div><h4>Carrier packet checklist</h4><p>Have these ready when we call.</p><ul><li>Active MC/DOT authority</li><li>Certificate of Insurance (COI)</li><li>Signed W-9</li><li>Notice of Assignment (NOA), if you use factoring</li></ul><p>Open today. Call <a href="tel:+19175734181">917-573-4181</a> or send the intake above. The free GPS is at <a href="https://ace9x.github.io/truckers-gps/">ace9x.github.io/truckers-gps</a>.</p></div>
+</div></details></div></section>
 
 <section class="proj" id="carservice" style="--c:#e6b94c;--g:rgba(230,185,76,.38)"><div class="w pg">
 <div><p class="kick rv">03 · Car Service app · White-label</p><h2 class="rv">Your base's own branded app.</h2>
@@ -365,14 +476,14 @@ mark.hl{background:var(--lime);color:#000;padding:0 .14em;border-radius:.12em;-w
 <div><h4>How it works</h4><ul><li>Specialized Grok Bot agents for building, QA, security checks, research and ops</li><li>Release gate: phone-width tap-throughs, real routes, offline checks, zero console errors</li><li>Every claim backed by a test, source or check</li><li>Free tiers until revenue covers paid tools</li></ul></div>
 <div><h4>Live today</h4><p>Running today across all products.</p><h4>Next (planned, no dates promised)</h4><ul><li>Add paid tools only when revenue covers them</li></ul></div></div></details></div></section>
 <section id="roadmap"><div class="w"><p class="kick rv">How we get there</p><h2 class="rv">The roadmap, step by step.</h2><p class="vp rv">Planned steps, in order. No promised dates except the ones in our plans.</p>
-<ol class="road"><li class="rv"><span>1</span><div><h3>Finish and test the apps</h3><p>Car service app production backend (sign-in and database), a private real-time server for live operations, EdgePro public beta, and every RigRoute release through the full QA gate.</p><p class="un"><b>Unlocked by:</b> Cloud and AI credits (Grok for Startups / xAI), beta testers.</p></div></li><li class="rv"><span>2</span><div><h3>First customers</h3><p>First car service bases licensing their own branded app, starting with launch client Rocapulco Supreme. First owner-operator dispatch clients.</p><p class="un"><b>Unlocked by:</b> Car service bases, carriers for dispatch, partners who make introductions.</p></div></li><li class="rv"><span>3</span><div><h3>Drivers using RigRoute</h3><p>Grow free RigRoute use metro by metro, with opt-in area stats and driver feedback driving each release.</p><p class="un"><b>Unlocked by:</b> Truck drivers and owner-operators, trucking communities.</p></div></li><li class="rv"><span>4</span><div><h3>Company foundations</h3><p>Submit Techstars Anywhere by Nov 18, 2026. Form a New York LLC on acceptance or when revenue covers it. Company domain and email.</p><p class="un"><b>Unlocked by:</b> Accelerators, grants, advisors.</p></div></li><li class="rv"><span>5</span><div><h3>Grow</h3><p>Optional RigRoute pro tools for fleets and dispatchers, self-hosted routing for fleet scale, and dispatch workflows built on the driver network.</p><p class="un"><b>Unlocked by:</b> Funding and partners to scale infrastructure and reach.</p></div></li></ol></div></section>
+<ol class="road"><li class="rv"><span>1</span><div><h3>Finish and test the apps</h3><p>Car service app production backend (sign-in and database), a private real-time server for live operations, EdgePro public beta, and every RigRoute release through the full QA gate.</p><p class="un"><b>Unlocked by:</b> Cloud and AI credits (Grok for Startups / xAI), beta testers.</p></div></li><li class="rv"><span>2</span><div><h3>First customers</h3><p>First car service bases licensing their own branded app, starting with launch client Rocapulco Supreme. RigRoute Dispatch is open for owner-operators and small fleets: 5% of linehaul, and the carrier approves every load.</p><p class="un"><b>Unlocked by:</b> Car service bases, carriers for dispatch, partners who make introductions.</p></div></li><li class="rv"><span>3</span><div><h3>Drivers using RigRoute</h3><p>Grow free RigRoute use metro by metro, with opt-in area stats and driver feedback driving each release.</p><p class="un"><b>Unlocked by:</b> Truck drivers and owner-operators, trucking communities.</p></div></li><li class="rv"><span>4</span><div><h3>Company foundations</h3><p>Submit Techstars Anywhere by Nov 18, 2026. Form a New York LLC on acceptance or when revenue covers it. Company domain and email.</p><p class="un"><b>Unlocked by:</b> Accelerators, grants, advisors.</p></div></li><li class="rv"><span>5</span><div><h3>Grow</h3><p>Optional RigRoute pro tools for fleets, and self-hosted routing for fleet scale.</p><p class="un"><b>Unlocked by:</b> Funding and partners to scale infrastructure and reach.</p></div></li></ol></div></section>
 <section id="asks"><div class="w"><p class="kick rv">What we're looking for</p><h2 class="rv">Here's how you can help.</h2>
-<div class="agrid"><div class="card rv"><h3>Funding and accelerators</h3><p>Techstars Anywhere (applying by Nov 18, 2026), Grok for Startups / xAI credits, and small-business grants.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Funding%20%2F%20accelerator">Email us →</a></p></div><div class="card rv"><h3>Car service bases</h3><p>Bases that want their own branded rider, driver and dispatch app.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Branded%20app%20for%20my%20base">Email us →</a></p></div><div class="card rv"><h3>Truck drivers</h3><p>Drivers and owner-operators to use RigRoute free and tell us what to fix.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=RigRoute%20driver%20feedback">Email us →</a></p></div><div class="card rv"><h3>Carriers for dispatch</h3><p>Owner-operators and small fleets who want a dispatcher.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Dispatch%20service">Email us →</a></p></div><div class="card rv"><h3>Partners and advisors</h3><p>People in trucking, livery, mobility or startups who can open doors or advise.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Partner%20%2F%20advisor">Email us →</a></p></div><div class="card rv"><h3>Beta testers</h3><p>Testers for the car service app and EdgePro.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Beta%20tester">Email us →</a></p></div></div></div></section>
+<div class="agrid"><div class="card rv"><h3>Funding and accelerators</h3><p>Techstars Anywhere (applying by Nov 18, 2026), Grok for Startups / xAI credits, and small-business grants.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Funding%20%2F%20accelerator">Email us →</a></p></div><div class="card rv"><h3>Car service bases</h3><p>Bases that want their own branded rider, driver and dispatch app.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Branded%20app%20for%20my%20base">Email us →</a></p></div><div class="card rv"><h3>Truck drivers</h3><p>Drivers and owner-operators to use RigRoute free and tell us what to fix.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=RigRoute%20driver%20feedback">Email us →</a></p></div><div class="card rv"><h3>Carriers for dispatch</h3><p>Owner-operators and small fleets. RigRoute Dispatch is 5% of linehaul, with no upfront fee, no lock-in, and your approval on every load.</p><p style="margin-top:16px"><a class="btn b1 sm" href="#get-dispatched">Get dispatched →</a></p></div><div class="card rv"><h3>Partners and advisors</h3><p>People in trucking, livery, mobility or startups who can open doors or advise.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Partner%20%2F%20advisor">Email us →</a></p></div><div class="card rv"><h3>Beta testers</h3><p>Testers for the car service app and EdgePro.</p><p style="margin-top:16px"><a class="btn b1 sm" href="mailto:tuprimo6@gmail.com?subject=Beta%20tester">Email us →</a></p></div></div></div></section>
 <section class="cx" id="contact" data-ribbon-scope aria-labelledby="cx-t">
 <svg class="ribbon" data-ribbon viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path pathLength="1" d="M1500 120 C 1180 40, 1060 420, 820 360 S 420 80, 260 300 S 420 760, 700 700 S 1100 620, 1500 760" stroke="#c6ff3d" stroke-width="58"/></svg>
 <div class="w"><h2 id="cx-t" data-split>Let's build something that <span class="ser">moves.</span></h2>
 <p data-reveal>Small businesses, drivers, fleets, bases, partners and investors: reach Ace Apps directly. Free first call, a working preview early.</p>
-<div class="cta" style="margin:0"><a class="btn big bk" data-magnet href="mailto:tuprimo6@gmail.com">Email Ace Apps</a><a class="btn big gr" data-magnet href="mailto:tuprimo6@gmail.com?subject=Website%20project">Start a website project →</a><a class="btn big" data-magnet style="background:#fff;color:#000;border:2px solid #000" href="https://ace9x.github.io/truckers-gps/">Try RigRoute</a></div>
+<div class="cta" style="margin:0"><a class="btn big bk" data-magnet href="mailto:tuprimo6@gmail.com">Email Ace Apps</a><a class="btn big gr" data-magnet href="mailto:tuprimo6@gmail.com?subject=Website%20project">Start a website project →</a><a class="btn big" data-magnet style="background:#fff;color:#000;border:2px solid #000" href="https://ace9x.github.io/truckers-gps/">Open free RigRoute GPS</a><a class="btn big" data-magnet style="background:#ffb020;color:#000;border:2px solid #ffb020" href="#get-dispatched">Get dispatched →</a></div>
 </div></section>
 
 </main>
