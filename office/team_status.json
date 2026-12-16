@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 16, 6:12 PM ET",
+ "updated": "Dec 16, 6:45 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Replacing boxed signature crop on client site"
+   "task": "Adding room-by-room pricing to client booking"
   },
   {
    "id": "finishing-touches",
