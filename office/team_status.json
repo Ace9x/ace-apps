@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 16, 4:19 PM ET",
+ "updated": "Dec 16, 4:42 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "waiting",
-   "task": "Site preview ready, waiting on design pick"
+   "status": "working",
+   "task": "Moving client site to permanent GitHub links"
   },
   {
    "id": "finishing-touches",
