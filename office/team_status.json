@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 17, 10:17 AM ET",
+ "updated": "Dec 17, 12:47 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "waiting",
-   "task": "Today's card needs a pick; reels paused"
+   "status": "working",
+   "task": "Working on an application"
   },
   {
    "id": "finishing-touches",
