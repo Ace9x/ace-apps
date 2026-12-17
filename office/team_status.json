@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 16, 7:18 PM ET",
+ "updated": "Dec 16, 9:18 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "waiting",
-   "task": "Client booking ready, waiting on payment and domain"
+   "task": "Booking page live, waiting on payment setup and domain"
   },
   {
    "id": "finishing-touches",
