@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 16, 6:45 PM ET",
+ "updated": "Dec 16, 7:18 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "working",
-   "task": "Adding room-by-room pricing to client booking"
+   "status": "waiting",
+   "task": "Client booking ready, waiting on payment and domain"
   },
   {
    "id": "finishing-touches",
