@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 17, 9:19 AM ET",
+ "updated": "Dec 17, 9:48 AM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "working",
-   "task": "DoorDash refund call still in progress"
+   "status": "idle",
+   "task": "Done: DoorDash refund; graded yesterday's card"
   },
   {
    "id": "finishing-touches",
