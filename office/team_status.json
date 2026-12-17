@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 17, 1:48 PM ET",
+ "updated": "Dec 17, 4:46 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "idle",
-   "task": "Stopped, nothing running"
+   "task": "Sent cleaned full sports desk review prompt"
   },
   {
    "id": "finishing-touches",
