@@ -1,54 +1,54 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 21, 6:05 AM ET",
+ "updated": "Dec 17, 4:46 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "working",
-   "task": "Full swarm live: Keep It Pushin redesign, Dispatch PR #11 open, inbox & grants done"
+   "status": "idle",
+   "task": "Sent cleaned full sports desk review prompt"
   },
   {
    "id": "finishing-touches",
    "name": "Finishing Touches",
    "role": "",
    "color": "#14b8a6",
-   "status": "working",
-   "task": "QA sweep on RigRoute & Ace Apps live sites"
+   "status": "idle",
+   "task": "Done: 500 RigRoute growth ideas list"
   },
   {
    "id": "game-creator",
    "name": "Game Creator",
    "role": "",
    "color": "#8b5cf6",
-   "status": "working",
-   "task": "Prepping next Sandbox Studio playable milestone"
+   "status": "idle",
+   "task": "Done: 500 game and creative ideas for RigRoute"
   },
   {
    "id": "music",
    "name": "Music",
    "role": "",
    "color": "#ef4444",
-   "status": "working",
-   "task": "Prepping Ace Apps & RigRoute promo audio hooks"
+   "status": "idle",
+   "task": "Done: 500 music-desk ideas for RigRoute"
   },
   {
    "id": "lawyer",
    "name": "Lawyer",
    "role": "",
    "color": "#22c55e",
-   "status": "waiting",
-   "task": "Done: Dec 21 compliance checklist (3 sign-offs needed)"
+   "status": "idle",
+   "task": "Done: 100 RigRoute legal and compliance items"
   },
   {
    "id": "dispatcher",
    "name": "Dispatcher",
    "role": "",
    "color": "#06b6d4",
-   "status": "working",
-   "task": "Running Monday RigRoute carrier outreach wave",
+   "status": "idle",
+   "task": "Done: 100 RigRoute fleet and partner ideas",
    "helpers": [
     {
      "id": "carrier-lead-sourcing",
@@ -77,8 +77,8 @@
    "name": "Financial Investments",
    "role": "",
    "color": "#f472b6",
-   "status": "working",
-   "task": "Checking Dec/Jan $0-fee grants & funding packages",
+   "status": "waiting",
+   "task": "Funding apps ready, need Ace's OK to apply",
    "helpers": [
     {
      "id": "grant-funding-scout",
@@ -107,8 +107,8 @@
    "name": "RigRoute Sponsors",
    "role": "",
    "color": "#3b82f6",
-   "status": "working",
-   "task": "Checking sponsor replies & pitching next affiliate batch",
+   "status": "waiting",
+   "task": "12 sponsor pitches waiting on Ace's answer",
    "helpers": [
     {
      "id": "sponsor-lead-prospector",
@@ -137,8 +137,8 @@
    "name": "Lead Finder",
    "role": "",
    "color": "#a3e635",
-   "status": "working",
-   "task": "Running Monday Dec 21 ICP lead sweep (100-partner list saved)",
+   "status": "idle",
+   "task": "Saved RigRoute partner prospects list",
    "helpers": [
     {
      "id": "ace-apps-client-prospector",
@@ -169,15 +169,15 @@
    "role": "",
    "color": "#f97316",
    "status": "idle",
-   "task": "Done: Audited all 16 bots & 11 skills (top 3 fixes ready)"
+   "task": "Done: 100 bot and automation ideas"
   },
   {
    "id": "e-coms",
    "name": "E-coms",
    "role": "",
    "color": "#eab308",
-   "status": "working",
-   "task": "Auditing Payhip listings & prepping next template pack",
+   "status": "waiting",
+   "task": "Workbook sale on Payhip needs Ace's yes",
    "helpers": [
     {
      "id": "payhip-product-builder",
@@ -207,8 +207,8 @@
    "name": "RigRoute Driver Growth",
    "role": "",
    "color": "#10b981",
-   "status": "working",
-   "task": "Re-running & executing free RigRoute driver growth plan",
+   "status": "error",
+   "task": "Driver-growth list didn't save, needs rerun",
    "helpers": [
     {
      "id": "cdl-school-fleet-outreach",
@@ -237,65 +237,32 @@
    "name": "Credit Repair Bot",
    "role": "",
    "color": "#6366f1",
-   "status": "waiting",
-   "task": "7 dispute templates ready; waiting on 3 bureau PDFs"
+   "status": "idle",
+   "task": "Done: RigRoute credit money ideas list"
   },
   {
    "id": "solar-clients",
    "name": "Solar Clients",
    "role": "",
    "color": "#ec4899",
-   "status": "working",
-   "task": "Researching NY & Long Island solar leads + drafts"
+   "status": "idle",
+   "task": "Done: 100 RigRoute and solar partner ideas"
   },
   {
    "id": "job-finder",
    "name": "Job Finder",
    "role": "",
-   "color": "#f59e0b",
-   "status": "working",
-   "task": "Running Monday remote $65k+ & CBP Buffalo job sweep"
+   "color": "#0ea5e9",
+   "status": "error",
+   "task": "Recruiting-partner leads stuck on limits"
   },
   {
    "id": "real-estate",
    "name": "Real Estate",
    "role": "",
-   "color": "#0ea5e9",
-   "status": "working",
-   "task": "Updating truck-parking leads & NYC Housing Connect"
-  },
-  {
-   "id": "design-studio",
-   "name": "Art Director",
-   "role": "Ace Apps Design Studio",
-   "color": "#d946ef",
-   "status": "working",
-   "task": "Leading Design Team: bespoke directions, playbook v1.1",
-   "bot_id": "66f46716-fdd4-442c-ae42-c42640e35f43",
-   "helpers": [
-    {
-     "id": "ui-motion-designer",
-     "name": "UI & Motion Designer",
-     "seat": 1,
-     "status": "working",
-     "task": "Upgrading 5 auto-shop UI & motion blueprints",
-     "color": "#e879f9",
-     "room": "design-studio",
-     "role": "Ace Apps Design Studio",
-     "bot_id": "c8404ec6-986b-4e5b-9968-a1ead3c55752"
-    },
-    {
-     "id": "visual-qa-design-critic",
-     "name": "Visual QA & Design Critic",
-     "seat": 2,
-     "status": "working",
-     "task": "Ready to critique auto-shop blueprints vs playbook",
-     "color": "#f0abfc",
-     "room": "design-studio",
-     "role": "Ace Apps Design Studio",
-     "bot_id": "1900a2db-f698-48f5-9ccd-64875a479f6a"
-    }
-   ]
+   "color": "#84cc16",
+   "status": "idle",
+   "task": "Done: 100 truck parking and partner leads"
   }
  ]
 }
