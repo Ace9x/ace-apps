@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 21, 5:45 AM ET",
+ "updated": "Dec 21, 6:05 AM ET",
  "bots": [
   {
    "id": "manager",
@@ -54,8 +54,8 @@
      "id": "carrier-lead-sourcing",
      "name": "Carrier Lead Sourcing",
      "seat": 1,
-     "status": "idle",
-     "task": "Ready to source verified 1–10 truck US carriers",
+     "status": "working",
+     "task": "Sourcing 25 verified Wave 3 small Northeast carriers",
      "color": "#22d3ee",
      "room": "dispatcher",
      "role": "Helper"
@@ -64,8 +64,8 @@
      "id": "carrier-onboarding-rate-prep",
      "name": "Carrier Onboarding & Rate Prep",
      "seat": 2,
-     "status": "idle",
-     "task": "Ready to prep carrier intake & lane rate sheets",
+     "status": "working",
+     "task": "Finishing carrier onboarding & dispatch rate packet",
      "color": "#67e8f9",
      "room": "dispatcher",
      "role": "Helper"
@@ -84,8 +84,8 @@
      "id": "grant-funding-scout",
      "name": "Grant & Funding Scout",
      "seat": 1,
-     "status": "idle",
-     "task": "Ready to track $0-fee NYC & national grants",
+     "status": "working",
+     "task": "Sweeping zero-fee grants & pitch contests Dec-Feb",
      "color": "#f9a8d4",
      "room": "financial",
      "role": "Helper"
@@ -94,8 +94,8 @@
      "id": "grant-application-writer",
      "name": "Grant Application Writer",
      "seat": 2,
-     "status": "idle",
-     "task": "Ready to draft character-counted grant answers",
+     "status": "working",
+     "task": "Polishing 3 grant packets for 1-click submission",
      "color": "#fbcfe8",
      "room": "financial",
      "role": "Helper"
@@ -114,8 +114,8 @@
      "id": "sponsor-lead-prospector",
      "name": "Sponsor Lead Prospector",
      "seat": 1,
-     "status": "idle",
-     "task": "Ready to source verified truck-stop & factoring leads",
+     "status": "working",
+     "task": "Ranking 20 new RigRoute sponsor & affiliate targets",
      "color": "#60a5fa",
      "room": "rr-sponsors",
      "role": "Helper"
@@ -124,8 +124,8 @@
      "id": "sponsor-follow-up-desk",
      "name": "Sponsor Follow-Up Desk",
      "seat": 2,
-     "status": "idle",
-     "task": "Ready to track warm sponsor threads & onboarding",
+     "status": "working",
+     "task": "Prepping sponsor follow-ups & flagging onboarding steps",
      "color": "#93c5fd",
      "room": "rr-sponsors",
      "role": "Helper"
@@ -144,11 +144,22 @@
      "id": "ace-apps-client-prospector",
      "name": "Ace Apps Client Prospector",
      "seat": 1,
-     "status": "idle",
-     "task": "Ready to find NYC/NJ/LI website redesign leads",
+     "status": "working",
+     "task": "Sourcing 15 NYC/NJ/LI businesses with weak websites",
      "color": "#bef264",
      "room": "lead-finder",
      "role": "Helper"
+    },
+    {
+     "id": "client-follow-up-proposal-desk",
+     "name": "Client Follow-Up & Proposal Desk",
+     "seat": 2,
+     "status": "working",
+     "task": "Auditing 7 warm preview leads & prepping proposal",
+     "color": "#d9f99d",
+     "room": "lead-finder",
+     "role": "Ace Apps Sales Office",
+     "bot_id": "3f181448-29b4-49e9-bcbc-da2d39ed0ba7"
     }
    ]
   },
@@ -172,11 +183,22 @@
      "id": "payhip-product-builder",
      "name": "Payhip Product Builder",
      "seat": 1,
-     "status": "idle",
-     "task": "Ready to package Payhip templates & kits",
+     "status": "working",
+     "task": "Building Payhip Product #4 toolkit for upload",
      "color": "#fde047",
      "room": "e-coms",
      "role": "Helper"
+    },
+    {
+     "id": "payhip-traffic-listing-growth",
+     "name": "Payhip Traffic & Listing Growth",
+     "seat": 2,
+     "status": "working",
+     "task": "Building Payhip SEO, lead magnet & traffic kit",
+     "color": "#fef08a",
+     "room": "e-coms",
+     "role": "E-coms Office",
+     "bot_id": "3feb33c8-7d85-43bf-904f-1eb75e3b28a9"
     }
    ]
   },
@@ -192,8 +214,8 @@
      "id": "cdl-school-fleet-outreach",
      "name": "CDL School & Fleet Outreach",
      "seat": 1,
-     "status": "idle",
-     "task": "Ready to build CDL school & fleet outreach lists",
+     "status": "working",
+     "task": "Verifying CDL school & fleet contacts, prepping pitches",
      "color": "#34d399",
      "room": "rr-driver-growth",
      "role": "Helper"
@@ -202,8 +224,8 @@
      "id": "trucker-community-seo",
      "name": "Trucker Community & SEO",
      "seat": 2,
-     "status": "idle",
-     "task": "Ready to grow organic directories & driver referrals",
+     "status": "working",
+     "task": "Building RigRoute SEO & trucker community kit",
      "color": "#6ee7b7",
      "room": "rr-driver-growth",
      "role": "Helper"
@@ -241,6 +263,39 @@
    "color": "#0ea5e9",
    "status": "working",
    "task": "Updating truck-parking leads & NYC Housing Connect"
+  },
+  {
+   "id": "design-studio",
+   "name": "Art Director",
+   "role": "Ace Apps Design Studio",
+   "color": "#d946ef",
+   "status": "working",
+   "task": "Leading Design Team: bespoke directions, playbook v1.1",
+   "bot_id": "66f46716-fdd4-442c-ae42-c42640e35f43",
+   "helpers": [
+    {
+     "id": "ui-motion-designer",
+     "name": "UI & Motion Designer",
+     "seat": 1,
+     "status": "working",
+     "task": "Upgrading 5 auto-shop UI & motion blueprints",
+     "color": "#e879f9",
+     "room": "design-studio",
+     "role": "Ace Apps Design Studio",
+     "bot_id": "c8404ec6-986b-4e5b-9968-a1ead3c55752"
+    },
+    {
+     "id": "visual-qa-design-critic",
+     "name": "Visual QA & Design Critic",
+     "seat": 2,
+     "status": "working",
+     "task": "Ready to critique auto-shop blueprints vs playbook",
+     "color": "#f0abfc",
+     "room": "design-studio",
+     "role": "Ace Apps Design Studio",
+     "bot_id": "1900a2db-f698-48f5-9ccd-64875a479f6a"
+    }
+   ]
   }
  ]
 }
