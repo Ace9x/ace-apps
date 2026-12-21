@@ -1,78 +1,78 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 17, 4:46 PM ET",
+ "updated": "Dec 21, 5:35 AM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "idle",
-   "task": "Sent cleaned full sports desk review prompt"
+   "status": "working",
+   "task": "Full swarm live: Keep It Pushin redesign, Dispatch PR #11 open, inbox & grants done"
   },
   {
    "id": "finishing-touches",
    "name": "Finishing Touches",
    "role": "",
    "color": "#14b8a6",
-   "status": "idle",
-   "task": "Done: 500 RigRoute growth ideas list"
+   "status": "working",
+   "task": "QA sweep on RigRoute & Ace Apps live sites"
   },
   {
    "id": "game-creator",
    "name": "Game Creator",
    "role": "",
    "color": "#8b5cf6",
-   "status": "idle",
-   "task": "Done: 500 game and creative ideas for RigRoute"
+   "status": "working",
+   "task": "Prepping next Sandbox Studio playable milestone"
   },
   {
    "id": "music",
    "name": "Music",
    "role": "",
    "color": "#ef4444",
-   "status": "idle",
-   "task": "Done: 500 music-desk ideas for RigRoute"
+   "status": "working",
+   "task": "Prepping Ace Apps & RigRoute promo audio hooks"
   },
   {
    "id": "lawyer",
    "name": "Lawyer",
    "role": "",
    "color": "#22c55e",
-   "status": "idle",
-   "task": "Done: 100 RigRoute legal and compliance items"
+   "status": "waiting",
+   "task": "Done: Dec 21 compliance checklist (3 sign-offs needed)"
   },
   {
    "id": "dispatcher",
    "name": "Dispatcher",
    "role": "",
    "color": "#06b6d4",
-   "status": "idle",
-   "task": "Done: 100 RigRoute fleet and partner ideas"
+   "status": "working",
+   "task": "Running Monday RigRoute carrier outreach wave"
   },
   {
    "id": "financial",
    "name": "Financial Investments",
    "role": "",
    "color": "#f472b6",
-   "status": "waiting",
-   "task": "Funding apps ready, need Ace's OK to apply"
+   "status": "working",
+   "task": "Checking Dec/Jan $0-fee grants & funding packages"
   },
   {
    "id": "rr-sponsors",
    "name": "RigRoute Sponsors",
    "role": "",
    "color": "#3b82f6",
-   "status": "waiting",
-   "task": "12 sponsor pitches waiting on Ace's answer"
+   "status": "working",
+   "task": "Checking sponsor replies & pitching next affiliate batch"
   },
   {
    "id": "lead-finder",
    "name": "Lead Finder",
    "role": "",
    "color": "#a3e635",
-   "status": "idle",
-   "task": "Saved RigRoute partner prospects list"
+   "status": "working",
+   "task": "Running Monday Dec 21 ICP lead sweep (100-partner list saved)"
   },
   {
    "id": "dr-eggbot",
@@ -80,55 +80,55 @@
    "role": "",
    "color": "#f97316",
    "status": "idle",
-   "task": "Done: 100 bot and automation ideas"
+   "task": "Done: Audited all 16 bots & 11 skills (top 3 fixes ready)"
   },
   {
    "id": "e-coms",
    "name": "E-coms",
    "role": "",
    "color": "#eab308",
-   "status": "waiting",
-   "task": "Workbook sale on Payhip needs Ace's yes"
+   "status": "working",
+   "task": "Auditing Payhip listings & prepping next template pack"
   },
   {
    "id": "rr-driver-growth",
    "name": "RigRoute Driver Growth",
    "role": "",
    "color": "#10b981",
-   "status": "error",
-   "task": "Driver-growth list didn't save, needs rerun"
+   "status": "working",
+   "task": "Re-running & executing free RigRoute driver growth plan"
   },
   {
    "id": "credit-repair",
    "name": "Credit Repair Bot",
    "role": "",
    "color": "#6366f1",
-   "status": "idle",
-   "task": "Done: RigRoute credit money ideas list"
+   "status": "waiting",
+   "task": "7 dispute templates ready; waiting on 3 bureau PDFs"
   },
   {
    "id": "solar-clients",
    "name": "Solar Clients",
    "role": "",
    "color": "#ec4899",
-   "status": "idle",
-   "task": "Done: 100 RigRoute and solar partner ideas"
+   "status": "working",
+   "task": "Researching NY & Long Island solar leads + drafts"
   },
   {
    "id": "job-finder",
    "name": "Job Finder",
    "role": "",
-   "color": "#0ea5e9",
-   "status": "error",
-   "task": "Recruiting-partner leads stuck on limits"
+   "color": "#f59e0b",
+   "status": "working",
+   "task": "Running Monday remote $65k+ & CBP Buffalo job sweep"
   },
   {
    "id": "real-estate",
    "name": "Real Estate",
    "role": "",
-   "color": "#84cc16",
-   "status": "idle",
-   "task": "Done: 100 truck parking and partner leads"
+   "color": "#0ea5e9",
+   "status": "working",
+   "task": "Updating truck-parking leads & NYC Housing Connect"
   }
  ]
 }
