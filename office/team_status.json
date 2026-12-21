@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 17, 4:46 PM ET",
+ "updated": "Dec 21, 8:21 AM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "idle",
-   "task": "Sent cleaned full sports desk review prompt"
+   "task": "Stopped all work on request; nothing running"
   },
   {
    "id": "finishing-touches",
@@ -16,39 +16,39 @@
    "role": "",
    "color": "#14b8a6",
    "status": "idle",
-   "task": "Done: 500 RigRoute growth ideas list"
+   "task": "Done: QA sweep of RigRoute and Ace Apps sites"
   },
   {
    "id": "game-creator",
    "name": "Game Creator",
    "role": "",
    "color": "#8b5cf6",
-   "status": "idle",
-   "task": "Done: 500 game and creative ideas for RigRoute"
+   "status": "waiting",
+   "task": "Chapter 1 milestone ready, needs OK to publish"
   },
   {
    "id": "music",
    "name": "Music",
    "role": "",
    "color": "#ef4444",
-   "status": "idle",
-   "task": "Done: 500 music-desk ideas for RigRoute"
+   "status": "waiting",
+   "task": "Music audit done, release billing needs a call"
   },
   {
    "id": "lawyer",
    "name": "Lawyer",
    "role": "",
    "color": "#22c55e",
-   "status": "idle",
-   "task": "Done: 100 RigRoute legal and compliance items"
+   "status": "waiting",
+   "task": "Compliance review done, sign-offs still open"
   },
   {
    "id": "dispatcher",
    "name": "Dispatcher",
    "role": "",
    "color": "#06b6d4",
-   "status": "idle",
-   "task": "Done: 100 RigRoute fleet and partner ideas",
+   "status": "waiting",
+   "task": "Follow-up drafts ready, needs send approval",
    "helpers": [
     {
      "id": "carrier-lead-sourcing",
@@ -78,7 +78,7 @@
    "role": "",
    "color": "#f472b6",
    "status": "waiting",
-   "task": "Funding apps ready, need Ace's OK to apply",
+   "task": "Grant packages ready, need review to submit",
    "helpers": [
     {
      "id": "grant-funding-scout",
@@ -108,7 +108,7 @@
    "role": "",
    "color": "#3b82f6",
    "status": "waiting",
-   "task": "12 sponsor pitches waiting on Ace's answer",
+   "task": "Sponsor drafts ready, need go-ahead to send",
    "helpers": [
     {
      "id": "sponsor-lead-prospector",
@@ -138,7 +138,7 @@
    "role": "",
    "color": "#a3e635",
    "status": "idle",
-   "task": "Saved RigRoute partner prospects list",
+   "task": "Done: Monday lead sweep, pitch openers saved",
    "helpers": [
     {
      "id": "ace-apps-client-prospector",
@@ -169,7 +169,7 @@
    "role": "",
    "color": "#f97316",
    "status": "idle",
-   "task": "Done: 100 bot and automation ideas"
+   "task": "Done: audit of bot profiles and skills"
   },
   {
    "id": "e-coms",
@@ -177,7 +177,7 @@
    "role": "",
    "color": "#eab308",
    "status": "waiting",
-   "task": "Workbook sale on Payhip needs Ace's yes",
+   "task": "Store products ready, awaiting launch decision",
    "helpers": [
     {
      "id": "payhip-product-builder",
@@ -207,8 +207,8 @@
    "name": "RigRoute Driver Growth",
    "role": "",
    "color": "#10b981",
-   "status": "error",
-   "task": "Driver-growth list didn't save, needs rerun",
+   "status": "waiting",
+   "task": "Growth pitches saved, waiting on send approval",
    "helpers": [
     {
      "id": "cdl-school-fleet-outreach",
@@ -237,32 +237,32 @@
    "name": "Credit Repair Bot",
    "role": "",
    "color": "#6366f1",
-   "status": "idle",
-   "task": "Done: RigRoute credit money ideas list"
+   "status": "waiting",
+   "task": "Letter templates ready, needs credit reports"
   },
   {
    "id": "solar-clients",
    "name": "Solar Clients",
    "role": "",
    "color": "#ec4899",
-   "status": "idle",
-   "task": "Done: 100 RigRoute and solar partner ideas"
+   "status": "waiting",
+   "task": "Solar outreach drafts saved, need send approval"
   },
   {
    "id": "job-finder",
    "name": "Job Finder",
    "role": "",
    "color": "#0ea5e9",
-   "status": "error",
-   "task": "Recruiting-partner leads stuck on limits"
+   "status": "idle",
+   "task": "Done: Monday job sweep, nothing applied"
   },
   {
    "id": "real-estate",
    "name": "Real Estate",
    "role": "",
    "color": "#84cc16",
-   "status": "idle",
-   "task": "Done: 100 truck parking and partner leads"
+   "status": "waiting",
+   "task": "Parking partner kit done, decisions still open"
   }
  ]
 }
