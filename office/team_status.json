@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 21, 5:35 AM ET",
+ "updated": "Dec 21, 5:45 AM ET",
  "bots": [
   {
    "id": "manager",
@@ -48,7 +48,29 @@
    "role": "",
    "color": "#06b6d4",
    "status": "working",
-   "task": "Running Monday RigRoute carrier outreach wave"
+   "task": "Running Monday RigRoute carrier outreach wave",
+   "helpers": [
+    {
+     "id": "carrier-lead-sourcing",
+     "name": "Carrier Lead Sourcing",
+     "seat": 1,
+     "status": "idle",
+     "task": "Ready to source verified 1–10 truck US carriers",
+     "color": "#22d3ee",
+     "room": "dispatcher",
+     "role": "Helper"
+    },
+    {
+     "id": "carrier-onboarding-rate-prep",
+     "name": "Carrier Onboarding & Rate Prep",
+     "seat": 2,
+     "status": "idle",
+     "task": "Ready to prep carrier intake & lane rate sheets",
+     "color": "#67e8f9",
+     "room": "dispatcher",
+     "role": "Helper"
+    }
+   ]
   },
   {
    "id": "financial",
@@ -56,7 +78,29 @@
    "role": "",
    "color": "#f472b6",
    "status": "working",
-   "task": "Checking Dec/Jan $0-fee grants & funding packages"
+   "task": "Checking Dec/Jan $0-fee grants & funding packages",
+   "helpers": [
+    {
+     "id": "grant-funding-scout",
+     "name": "Grant & Funding Scout",
+     "seat": 1,
+     "status": "idle",
+     "task": "Ready to track $0-fee NYC & national grants",
+     "color": "#f9a8d4",
+     "room": "financial",
+     "role": "Helper"
+    },
+    {
+     "id": "grant-application-writer",
+     "name": "Grant Application Writer",
+     "seat": 2,
+     "status": "idle",
+     "task": "Ready to draft character-counted grant answers",
+     "color": "#fbcfe8",
+     "room": "financial",
+     "role": "Helper"
+    }
+   ]
   },
   {
    "id": "rr-sponsors",
@@ -64,7 +108,29 @@
    "role": "",
    "color": "#3b82f6",
    "status": "working",
-   "task": "Checking sponsor replies & pitching next affiliate batch"
+   "task": "Checking sponsor replies & pitching next affiliate batch",
+   "helpers": [
+    {
+     "id": "sponsor-lead-prospector",
+     "name": "Sponsor Lead Prospector",
+     "seat": 1,
+     "status": "idle",
+     "task": "Ready to source verified truck-stop & factoring leads",
+     "color": "#60a5fa",
+     "room": "rr-sponsors",
+     "role": "Helper"
+    },
+    {
+     "id": "sponsor-follow-up-desk",
+     "name": "Sponsor Follow-Up Desk",
+     "seat": 2,
+     "status": "idle",
+     "task": "Ready to track warm sponsor threads & onboarding",
+     "color": "#93c5fd",
+     "room": "rr-sponsors",
+     "role": "Helper"
+    }
+   ]
   },
   {
    "id": "lead-finder",
@@ -72,7 +138,19 @@
    "role": "",
    "color": "#a3e635",
    "status": "working",
-   "task": "Running Monday Dec 21 ICP lead sweep (100-partner list saved)"
+   "task": "Running Monday Dec 21 ICP lead sweep (100-partner list saved)",
+   "helpers": [
+    {
+     "id": "ace-apps-client-prospector",
+     "name": "Ace Apps Client Prospector",
+     "seat": 1,
+     "status": "idle",
+     "task": "Ready to find NYC/NJ/LI website redesign leads",
+     "color": "#bef264",
+     "room": "lead-finder",
+     "role": "Helper"
+    }
+   ]
   },
   {
    "id": "dr-eggbot",
@@ -88,7 +166,19 @@
    "role": "",
    "color": "#eab308",
    "status": "working",
-   "task": "Auditing Payhip listings & prepping next template pack"
+   "task": "Auditing Payhip listings & prepping next template pack",
+   "helpers": [
+    {
+     "id": "payhip-product-builder",
+     "name": "Payhip Product Builder",
+     "seat": 1,
+     "status": "idle",
+     "task": "Ready to package Payhip templates & kits",
+     "color": "#fde047",
+     "room": "e-coms",
+     "role": "Helper"
+    }
+   ]
   },
   {
    "id": "rr-driver-growth",
@@ -96,7 +186,29 @@
    "role": "",
    "color": "#10b981",
    "status": "working",
-   "task": "Re-running & executing free RigRoute driver growth plan"
+   "task": "Re-running & executing free RigRoute driver growth plan",
+   "helpers": [
+    {
+     "id": "cdl-school-fleet-outreach",
+     "name": "CDL School & Fleet Outreach",
+     "seat": 1,
+     "status": "idle",
+     "task": "Ready to build CDL school & fleet outreach lists",
+     "color": "#34d399",
+     "room": "rr-driver-growth",
+     "role": "Helper"
+    },
+    {
+     "id": "trucker-community-seo",
+     "name": "Trucker Community & SEO",
+     "seat": 2,
+     "status": "idle",
+     "task": "Ready to grow organic directories & driver referrals",
+     "color": "#6ee7b7",
+     "room": "rr-driver-growth",
+     "role": "Helper"
+    }
+   ]
   },
   {
    "id": "credit-repair",
