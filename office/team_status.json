@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 5:48 PM ET",
+ "updated": "Dec 23, 6:18 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "working",
-   "task": "Cleaning craft-engine warnings before flagship"
+   "status": "idle",
+   "task": "Done: luxury studio flagship merged"
   },
   {
    "id": "finishing-touches",
