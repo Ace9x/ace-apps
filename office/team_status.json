@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 3:21 PM ET",
+ "updated": "Dec 23, 3:45 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Working open tasks; one follow-up send awaits OK"
+   "task": "Working episode video, concept sites, and UI fixes"
   },
   {
    "id": "finishing-touches",
@@ -23,32 +23,32 @@
    "name": "Game Creator",
    "role": "",
    "color": "#8b5cf6",
-   "status": "waiting",
-   "task": "Chapter 1 milestone ready, needs OK to publish"
+   "status": "idle",
+   "task": "Done: story chapter published"
   },
   {
    "id": "music",
    "name": "Music",
    "role": "",
    "color": "#ef4444",
-   "status": "waiting",
-   "task": "Music audit done, release billing needs a call"
+   "status": "idle",
+   "task": "Done: music audit"
   },
   {
    "id": "lawyer",
    "name": "Lawyer",
    "role": "",
    "color": "#22c55e",
-   "status": "waiting",
-   "task": "Compliance review done, sign-offs still open"
+   "status": "idle",
+   "task": "Done: compliance review"
   },
   {
    "id": "dispatcher",
    "name": "Dispatcher",
    "role": "",
    "color": "#06b6d4",
-   "status": "waiting",
-   "task": "Follow-up drafts ready, needs send approval",
+   "status": "idle",
+   "task": "Done: client follow-ups sent",
    "helpers": [
     {
      "id": "carrier-lead-sourcing",
@@ -77,8 +77,8 @@
    "name": "Financial Investments",
    "role": "",
    "color": "#f472b6",
-   "status": "waiting",
-   "task": "Grant packages ready, need review to submit",
+   "status": "idle",
+   "task": "Done: grant packages prepared",
    "helpers": [
     {
      "id": "grant-funding-scout",
@@ -107,8 +107,8 @@
    "name": "RigRoute Sponsors",
    "role": "",
    "color": "#3b82f6",
-   "status": "waiting",
-   "task": "Sponsor drafts ready, need go-ahead to send",
+   "status": "idle",
+   "task": "Done: sponsor drafts saved",
    "helpers": [
     {
      "id": "sponsor-lead-prospector",
@@ -176,8 +176,8 @@
    "name": "E-coms",
    "role": "",
    "color": "#eab308",
-   "status": "waiting",
-   "task": "Store products ready, awaiting launch decision",
+   "status": "idle",
+   "task": "Done: store products prepared",
    "helpers": [
     {
      "id": "payhip-product-builder",
@@ -207,8 +207,8 @@
    "name": "RigRoute Driver Growth",
    "role": "",
    "color": "#10b981",
-   "status": "waiting",
-   "task": "Growth pitches saved, waiting on send approval",
+   "status": "idle",
+   "task": "Done: growth pitches saved",
    "helpers": [
     {
      "id": "cdl-school-fleet-outreach",
@@ -237,16 +237,16 @@
    "name": "Credit Repair Bot",
    "role": "",
    "color": "#6366f1",
-   "status": "waiting",
-   "task": "Letter templates ready, needs credit reports"
+   "status": "idle",
+   "task": "Done: letter templates ready"
   },
   {
    "id": "solar-clients",
    "name": "Solar Clients",
    "role": "",
    "color": "#ec4899",
-   "status": "waiting",
-   "task": "Solar outreach drafts saved, need send approval"
+   "status": "idle",
+   "task": "Done: solar outreach drafts saved"
   },
   {
    "id": "job-finder",
@@ -261,8 +261,8 @@
    "name": "Real Estate",
    "role": "",
    "color": "#84cc16",
-   "status": "waiting",
-   "task": "Parking partner kit done, decisions still open"
+   "status": "idle",
+   "task": "Done: parking partner kit prepared"
   }
  ]
 }
