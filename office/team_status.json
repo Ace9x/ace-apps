@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 5:15 PM ET",
+ "updated": "Dec 23, 5:48 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Final checks on craft engines, then flagship build"
+   "task": "Cleaning craft-engine warnings before flagship"
   },
   {
    "id": "finishing-touches",
