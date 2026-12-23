@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 4:42 PM ET",
+ "updated": "Dec 23, 5:15 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Building Relentless concept sites, then Concept 6"
+   "task": "Final checks on craft engines, then flagship build"
   },
   {
    "id": "finishing-touches",
@@ -16,7 +16,7 @@
    "role": "",
    "color": "#14b8a6",
    "status": "idle",
-   "task": "Done: live QA sweep of two sites"
+   "task": "Done: auto studio QA and finishing pass"
   },
   {
    "id": "game-creator",
