@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 3:45 PM ET",
+ "updated": "Dec 23, 4:18 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Working episode video, concept sites, and UI fixes"
+   "task": "Building concept sites and episode video"
   },
   {
    "id": "finishing-touches",
@@ -16,15 +16,15 @@
    "role": "",
    "color": "#14b8a6",
    "status": "idle",
-   "task": "Done: QA sweep of RigRoute and Ace Apps sites"
+   "task": "Done: live QA sweep of two sites"
   },
   {
    "id": "game-creator",
    "name": "Game Creator",
    "role": "",
    "color": "#8b5cf6",
-   "status": "idle",
-   "task": "Done: story chapter published"
+   "status": "working",
+   "task": "Building and testing story chapter 2"
   },
   {
    "id": "music",
@@ -32,7 +32,7 @@
    "role": "",
    "color": "#ef4444",
    "status": "idle",
-   "task": "Done: music audit"
+   "task": "Done: episode theme track"
   },
   {
    "id": "lawyer",
@@ -40,7 +40,7 @@
    "role": "",
    "color": "#22c55e",
    "status": "idle",
-   "task": "Done: compliance review"
+   "task": "Done: client website agreement draft"
   },
   {
    "id": "dispatcher",
