@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 6:48 PM ET",
+ "updated": "Dec 23, 8:46 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "idle",
-   "task": "Done: tonight's sports desk posted"
+   "status": "waiting",
+   "task": "Waiting on answers to assessment practice questions"
   },
   {
    "id": "finishing-touches",
@@ -48,7 +48,7 @@
    "role": "",
    "color": "#06b6d4",
    "status": "idle",
-   "task": "Done: client follow-ups sent",
+   "task": "Done: carrier leads and rate packet saved",
    "helpers": [
     {
      "id": "carrier-lead-sourcing",
@@ -138,7 +138,7 @@
    "role": "",
    "color": "#a3e635",
    "status": "idle",
-   "task": "Done: Monday lead sweep, pitch openers saved",
+   "task": "Done: studio proposal kit saved",
    "helpers": [
     {
      "id": "ace-apps-client-prospector",
