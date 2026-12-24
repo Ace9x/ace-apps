@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 24, 9:14 AM ET",
+ "updated": "Dec 24, 9:50 AM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "waiting",
-   "task": "Waiting: dispatch follow-up drafts ready to review"
+   "status": "idle",
+   "task": "Done: Driver Deals partner cards published"
   },
   {
    "id": "finishing-touches",
