@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 24, 10:21 AM ET",
+ "updated": "Dec 24, 10:50 AM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "idle",
-   "task": "Done: today's card graded, one LEAN only"
+   "task": "Done: yesterday's pick results graded"
   },
   {
    "id": "finishing-touches",
