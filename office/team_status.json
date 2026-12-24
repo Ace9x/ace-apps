@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 23, 8:46 PM ET",
+ "updated": "Dec 24, 9:14 AM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "waiting",
-   "task": "Waiting on answers to assessment practice questions"
+   "task": "Waiting: dispatch follow-up drafts ready to review"
   },
   {
    "id": "finishing-touches",
