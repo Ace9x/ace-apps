@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 24, 2:48 PM ET",
+ "updated": "Dec 24, 3:19 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "working",
-   "task": "Working: second pass and life timeline page"
+   "status": "waiting",
+   "task": "Waiting: confirm partner portal review time"
   },
   {
    "id": "finishing-touches",
