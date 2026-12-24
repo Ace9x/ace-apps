@@ -1,14 +1,14 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 24, 3:51 PM ET",
+ "updated": "Dec 24, 6:46 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "waiting",
-   "task": "Waiting: reminder for next week's text scan"
+   "status": "idle",
+   "task": "Done: sports desk for tonight and Friday"
   },
   {
    "id": "finishing-touches",
