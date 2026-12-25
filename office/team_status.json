@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 24, 6:46 PM ET",
+ "updated": "Dec 25, 9:20 AM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "idle",
-   "task": "Done: sports desk for tonight and Friday"
+   "task": "Done: daily course badges and holiday check-in"
   },
   {
    "id": "finishing-touches",
