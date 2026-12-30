@@ -2,88 +2,153 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>J. Stein Locksmiths | Free redesign preview</title>
 <meta name="description" content="Free redesign preview for J. Stein Locksmiths. Not the official site.">
+<link rel="stylesheet" href="../fonts/playfair.css">
+<link rel="stylesheet" href="../fonts/libre-franklin.css">
 <style>
-:root{--c1:#1b2a41;--c2:#e3a008;--c3:#fbf4e1;--on2:#111;--ink:#14161a;--muted:#5b6270}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;padding-bottom:72px}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.preview-bar{background:#fffbe6;color:#5a4a00;font-size:13px;text-align:center;padding:6px 12px;border-bottom:1px solid #f0e2a0}
-header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eceef2}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-weight:800;letter-spacing:-.02em;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px}
-.mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
-nav a{text-decoration:none;font-size:14px;color:var(--muted);margin-left:18px}nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent}
-.btn-primary{background:var(--c2);color:var(--on2)}.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
-.hero{background:radial-gradient(1200px 500px at 85% -10%,color-mix(in srgb,var(--c2) 55%,transparent),transparent 60%),linear-gradient(160deg,var(--c1),color-mix(in srgb,var(--c1) 70%,#000));color:#fff;padding:64px 0 56px}
-.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.12);padding:6px 12px;border-radius:99px}
-.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.08;letter-spacing:-.03em;margin:18px 0 14px;max-width:16ch}
-.hero p{font-size:18px;max-width:58ch;opacity:.92;margin:0 0 26px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.badges span{font-size:13px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
-section{padding:56px 0}h2{font-size:clamp(24px,4vw,34px);letter-spacing:-.02em;margin:0 0 8px}.lead{color:var(--muted);margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.card{border:1px solid #e7e9ee;border-radius:16px;padding:20px;background:#fff;transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(20,22,26,.08)}
-.card .dot{width:36px;height:36px;border-radius:10px;background:var(--c3);color:var(--c1);display:grid;place-items:center;font-weight:800;margin-bottom:12px}
-.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:15px}
-.alt{background:var(--c3)}
-.two{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
-@media(max-width:820px){.two{grid-template-columns:1fr}nav{display:none}}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e3e6ec}
-td{padding:12px 16px;border-bottom:1px solid #eef0f4;font-size:15px}td:last-child{text-align:right;font-weight:600}
-tr.today td{background:color-mix(in srgb,var(--c2) 14%,#fff)}tr.today td:first-child::after{content:" · today";color:var(--c2);font-weight:700}
-.visit{background:#fff;border:1px solid #e3e6ec;border-radius:16px;padding:22px}
-.visit .row{margin:0 0 14px}.visit .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
-.visit a.big{font-size:22px;font-weight:800;text-decoration:none;color:var(--c1)}
-.mapcard{display:block;margin-top:8px;border-radius:14px;height:150px;background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 85%,#fff),var(--c2));color:#fff;text-decoration:none;display:grid;place-items:center;font-weight:800;font-size:17px;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 1px,transparent 1px 28px),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 28px),linear-gradient(135deg,var(--c1),var(--c2))}
-.about p{font-size:17px;max-width:70ch}
-footer{background:#0e0f12;color:#b9bec8;padding:32px 0;font-size:14px}footer a{color:#fff}
-.note{margin-top:14px;padding:10px 14px;border-radius:10px;background:#1b1d22;color:#e8eaee;display:inline-block}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid #e3e6ec}
-.callbar a{flex:1;justify-content:center}.callbar .btn-dark{background:var(--c1);color:#fff}
-@media(min-width:821px){.callbar{display:none}body{padding-bottom:0}}
+:root{--ground:#efe6d4;--ink:#1c1914;--muted:#5a5144;--accent:#8a6a12;--focus:#8a6a12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;max-width:100%;overflow-x:hidden}
+body{font-family:"Libre Franklin",sans-serif;color:var(--ink);background:var(--ground);line-height:1.55;font-size:17px}
+a{color:inherit}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-48px;background:#1c1914;color:#fff;padding:10px 14px;z-index:80;text-decoration:none}.skip:focus{top:12px}
+.preview-bar{background:#1c1914;color:#efe6d4;font-size:14px;text-align:center;padding:8px 14px;border-bottom:4px solid #c9a227}
+.wrap{width:min(1120px,calc(100% - 32px));margin:0 auto}
+header.top{position:sticky;top:0;z-index:40;background:#f7f0e2;border-bottom:1px solid #d8c9a8;box-shadow:0 8px 18px rgba(28,25,20,.1)}
+header.top .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1 1 auto;font-family:"Playfair Display",serif;font-size:22px}
+.brand span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mark{width:18px;height:34px;background:#c9a227;border:2px solid #1c1914;flex:0 0 18px}
+.menu-btn{display:none;width:48px;height:48px;border:0;background:transparent;align-items:center;justify-content:center;cursor:pointer;color:#1c1914}
+.menu-btn .bars,.menu-btn .bars:before,.menu-btn .bars:after{display:block;width:22px;height:2px;background:currentColor;position:relative}
+.menu-btn .bars:before,.menu-btn .bars:after{content:"";position:absolute;left:0}.menu-btn .bars:before{top:-7px}.menu-btn .bars:after{top:7px}
+.menu-btn[aria-expanded="true"] .bars{background:transparent}.menu-btn[aria-expanded="true"] .bars:before{top:0;transform:rotate(45deg)}.menu-btn[aria-expanded="true"] .bars:after{top:0;transform:rotate(-45deg)}
+.menu-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#site-nav{display:flex}#site-nav a{text-decoration:none;min-height:48px;display:inline-flex;align-items:center;padding:0 12px;font-size:16px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;text-decoration:none;font-weight:800;font-size:16px;border:2px solid transparent}
+.btn:active{transform:scale(.97)}.btn-primary{background:#c9a227;color:#1c1914;box-shadow:4px 4px 0 #1c1914}.btn-line{border-color:#1c1914;background:#f7f0e2}.btn-dark{background:#1c1914;color:#efe6d4}
+.head-call{flex:0 0 auto}.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+h1,h2,h3{text-wrap:balance;margin:0}p{text-wrap:pretty}
+.hero{padding:28px 0 36px}
+.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:center}
+.plaque{background:#c9a227;border:10px solid #8a7018;box-shadow:inset 0 1px 0 #f0d878,10px 12px 0 #1c1914;padding:28px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+.plaque .est{font-family:"Playfair Display",serif;font-size:72px;line-height:.85;margin:0}
+.plaque p{margin:0;font-weight:700}
+.place{margin:0 0 10px;font-weight:700}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(34px,5vw,58px);line-height:1.05;max-width:14ch}
+.deck{font-size:18px;max-width:48ch;margin:16px 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:22px 0 0}
+.facts li{border-bottom:2px solid #1c1914;padding:4px 0;font-weight:700;margin-right:12px}
+.services{padding:56px 0;background:#f7f0e2}
+.lead{color:var(--muted);margin:8px 0 24px}
+h2{font-family:"Playfair Display",serif;font-size:clamp(30px,4vw,42px)}
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.ledger article{padding:16px 0;border-bottom:1px solid #d8c9a8}
+.ledger h3{font-family:"Playfair Display",serif;font-size:24px;margin-bottom:4px}
+.ledger p{margin:0}
+.hours{padding:56px 0}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
+.hours table{width:100%;border-collapse:collapse;background:#f7f0e2;border:2px solid #1c1914;font-variant-numeric:tabular-nums}
+.hours td{padding:12px 14px;font-size:16px;border-bottom:1px solid #d8c9a8}
+.hours td:last-child{text-align:right;font-weight:800}
+.hours tr.today td{background:#c9a227}
+.hours tr.today td:first-child:after{content:" · today";font-weight:800}
+.visit{background:#1c1914;color:#efe6d4;padding:24px;box-shadow:8px 8px 0 #c9a227}
+.visit a{color:#e6c75a}.visit .row{margin:0 0 16px}.visit .lbl{margin:0 0 4px}
+.visit a.big{font-size:28px;font-weight:800;text-decoration:none;font-variant-numeric:tabular-nums}
+.addr,.visit a{overflow-wrap:anywhere}.addr{margin:0}
+.maplink{display:flex;align-items:center;justify-content:center;min-height:120px;text-decoration:none;font-weight:800;font-size:18px;margin-top:8px;background:#c9a227;color:#1c1914}
+.about{padding:56px 0;background:#1c1914;color:#efe6d4}.about p{font-size:20px;max-width:62ch}
+footer{background:#120f0c;color:#efe6d4;padding:32px 0 40px}footer a{overflow-wrap:anywhere}
+.note{margin-top:14px;padding:12px 14px;display:inline-block;border:1px solid #c9a227}
+.callbar{display:none}
+@media(max-width:820px){
+ .menu-btn{display:inline-flex}
+ #site-nav{display:none;position:absolute;left:0;right:0;top:100%;z-index:70;flex-direction:column;padding:8px 16px 16px;background:#f7f0e2;border-bottom:2px solid #1c1914}
+ #site-nav.is-open{display:flex}.head-call{display:none}
+ .hero-grid,.split,.ledger{grid-template-columns:1fr}
+ .hero{padding:18px 0 22px}.hero h1{font-size:34px}.plaque{min-height:0;padding:20px;order:2}.hero-grid > div{order:1}.plaque .est{font-size:56px}
+ .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#f7f0e2;border-top:2px solid #1c1914}
+ .callbar a{flex:1}body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.btn:active{transform:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="preview-bar">Free redesign preview by Ace Apps. Not the official site.</div>
-<header class="top"><div class="wrap">
- <a class="brand" href="#"><span class="mark">J</span>J. Stein Locksmiths</a>
- <nav><a href="#services">Services</a><a href="#hours">Hours</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
- <a class="btn btn-primary" style="padding:9px 14px;font-size:14px" href="tel:+17185235425">Call</a>
+<header class="top"><div class="wrap bar">
+ <a class="brand" href="#"><span class="mark" aria-hidden="true"></span><span>J. Stein Locksmiths</span></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="bars" aria-hidden="true"></span><span class="menu-label">Open menu</span></button>
+ <nav id="site-nav" aria-label="Primary"><a href="#services">Services</a><a href="#hours">Hours</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a class="btn btn-primary head-call" href="tel:+17185235425">Call</a>
 </div></header>
-<section class="hero"><div class="wrap">
- <span class="kicker">Jamaica, Queens locksmiths since 1900</span>
- <h1>Locked out? Neighborhood locksmiths for over 100 years</h1>
- <p>Lockouts, re-keying, high-security locks, safes and 24-hour emergency service for homes, cars and businesses across all five boroughs and Long Island.</p>
- <div class="cta"><a class="btn btn-primary" href="tel:+17185235425">&#9742; Call 718-523-5425</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Stein+Locksmiths%2C+89-66+162nd+St%2C+Jamaica%2C+NY+11432" target="_blank" rel="noopener">Get directions</a></div>
- <div class="badges"><span>Since 1900</span><span>24-hour emergency service</span><span>All 5 boroughs + Long Island</span><span>Free parking</span></div>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+ <aside class="plaque"><p class="est">1900</p><p>Jamaica, Queens<br>89-66 162nd St<br>24-hour emergency service</p></aside>
+ <div>
+  <p class="place">Jamaica, Queens locksmiths since 1900</p>
+  <h1>Locked out? Neighborhood locksmiths for over 100 years</h1>
+  <p class="deck">Lockouts, re-keying, high-security locks, safes and 24-hour emergency service for homes, cars and businesses across all five boroughs and Long Island.</p>
+  <div class="cta-row"><a class="btn btn-primary" href="tel:+17185235425">Call 718-523-5425</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Stein+Locksmiths%2C+89-66+162nd+St%2C+Jamaica%2C+NY+11432" target="_blank" rel="noopener">Get directions</a></div>
+  <ul class="facts"><li>Since 1900</li><li>24-hour emergency service</li><li>All 5 boroughs + Long Island</li><li>Free parking</li></ul>
+ </div>
 </div></section>
-<section id="services"><div class="wrap">
+<section id="services" class="services"><div class="wrap">
  <h2>What we do</h2><p class="lead">Tap call any time to ask a question or book a visit.</p>
- <div class="grid"><div class="card"><div class="dot">1</div><h3>Lockouts</h3><p>Day-to-day lockout service for vehicles and buildings.</p></div><div class="card"><div class="dot">2</div><h3>Re-keying</h3><p>Re-key one lock or many, home or business.</p></div><div class="card"><div class="dot">3</div><h3>High-security locks</h3><p>High security locks, master key systems and chip keys.</p></div><div class="card"><div class="dot">4</div><h3>Auto locks</h3><p>24/7 fast emergency help when you're locked out of your car.</p></div><div class="card"><div class="dot">5</div><h3>Safes</h3><p>Commercial and residential safes for your valuables.</p></div><div class="card"><div class="dot">6</div><h3>Access control</h3><p>Electronic access control systems, installed and serviced.</p></div><div class="card"><div class="dot">7</div><h3>Window gates &amp; security doors</h3><p>Standard or custom window gates, security doors and buzzer systems.</p></div><div class="card"><div class="dot">8</div><h3>Repairs &amp; upgrades</h3><p>Lock repairs, upgrades and broken-key extraction.</p></div></div>
+ <div class="ledger">
+  <article><h3>Lockouts</h3><p>Day-to-day lockout service for vehicles and buildings.</p></article>
+  <article><h3>Re-keying</h3><p>Re-key one lock or many, home or business.</p></article>
+  <article><h3>High-security locks</h3><p>High security locks, master key systems and chip keys.</p></article>
+  <article><h3>Auto locks</h3><p>24/7 fast emergency help when you're locked out of your car.</p></article>
+  <article><h3>Safes</h3><p>Commercial and residential safes for your valuables.</p></article>
+  <article><h3>Access control</h3><p>Electronic access control systems, installed and serviced.</p></article>
+  <article><h3>Window gates &amp; security doors</h3><p>Standard or custom window gates, security doors and buzzer systems.</p></article>
+  <article><h3>Repairs &amp; upgrades</h3><p>Lock repairs, upgrades and broken-key extraction.</p></article>
+ </div>
 </div></section>
-<section id="hours" class="alt"><div class="wrap two">
- <div><h2>Hours</h2><p class="lead">Shop hours as listed by J. Stein. 24-hour emergency service is also available. Please confirm.</p><table class="wk"><tr><td>Monday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Tuesday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Wednesday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Thursday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Friday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Saturday</td><td>8:00 AM – 5:30 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
+<section id="hours" class="hours"><div class="wrap split">
+ <div>
+  <h2>Hours</h2><p class="lead">Shop hours as listed by J. Stein. 24-hour emergency service is also available. Please confirm.</p>
+  <table class="wk"><tbody>
+   <tr><td>Monday</td><td>8:00 AM – 5:30 PM</td></tr>
+   <tr><td>Tuesday</td><td>8:00 AM – 5:30 PM</td></tr>
+   <tr><td>Wednesday</td><td>8:00 AM – 5:30 PM</td></tr>
+   <tr><td>Thursday</td><td>8:00 AM – 5:30 PM</td></tr>
+   <tr><td>Friday</td><td>8:00 AM – 5:30 PM</td></tr>
+   <tr><td>Saturday</td><td>8:00 AM – 5:30 PM</td></tr>
+   <tr><td>Sunday</td><td>Closed</td></tr>
+  </tbody></table>
+ </div>
  <div id="contact" class="visit">
-  <div class="row"><div class="lbl">Call</div><a class="big" href="tel:+17185235425">718-523-5425</a></div>
-  <div class="row"><div class="lbl">Email</div><a href="mailto:jsteinlock@aol.com">jsteinlock@aol.com</a></div>
-  <div class="row"><div class="lbl">Visit</div>89-66 162nd St, Jamaica, NY 11432</div>
-  <a class="mapcard" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Stein+Locksmiths%2C+89-66+162nd+St%2C+Jamaica%2C+NY+11432" target="_blank" rel="noopener">&#128205; Open in Google Maps</a>
-  <div class="cta" style="margin-top:14px"><a class="btn btn-primary" href="tel:+17185235425">Call now</a><a class="btn" style="border-color:var(--c1);color:var(--c1)" href="mailto:jsteinlock@aol.com">Email the shop</a></div>
+  <h2>Visit the shop</h2>
+  <div class="row"><p class="lbl">Call</p><a class="big" href="tel:+17185235425">718-523-5425</a></div>
+  <div class="row"><p class="lbl">Email</p><a href="mailto:jsteinlock@aol.com">jsteinlock@aol.com</a></div>
+  <div class="row"><p class="lbl">Visit</p><p class="addr">89-66 162nd St, Jamaica, NY 11432</p></div>
+  <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Stein+Locksmiths%2C+89-66+162nd+St%2C+Jamaica%2C+NY+11432" target="_blank" rel="noopener">Open in Google Maps</a>
+  <div class="cta-row" style="margin-top:16px"><a class="btn btn-primary" href="tel:+17185235425">Call now</a><a class="btn btn-line" href="mailto:jsteinlock@aol.com">Email the shop</a></div>
  </div>
 </div></section>
 <section id="about" class="about"><div class="wrap"><h2>About J. Stein Locksmiths</h2><p>J. Stein Locksmiths has been a staple of the Jamaica, Queens community since 1900. Residential, commercial, office, government and airport customers rely on our trained locksmiths for security options that fit, and we serve all five boroughs and Long Island.</p></div></section>
+</main>
 <footer><div class="wrap">
- <div><strong style="color:#fff">J. Stein Locksmiths</strong> · 89-66 162nd St, Jamaica, NY 11432 · <a href="tel:+17185235425">718-523-5425</a></div>
+ <div><strong>J. Stein Locksmiths</strong> · 89-66 162nd St, Jamaica, NY 11432 · <a href="tel:+17185235425">718-523-5425</a></div>
  <div class="note">Free redesign preview by Ace Apps. Not the official site. No photos used; all graphics are CSS.</div>
 </div></footer>
-<div class="callbar"><a class="btn btn-primary" href="tel:+17185235425">&#9742; Call</a><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Stein+Locksmiths%2C+89-66+162nd+St%2C+Jamaica%2C+NY+11432" target="_blank" rel="noopener">Directions</a></div>
-<script>(function(){var d=new Date().getDay();var r=document.querySelectorAll('#hours table.wk tr');var i=(d+6)%7;if(r[i])r[i].className='today';})();</script>
+<div class="callbar"><a class="btn btn-primary" href="tel:+17185235425">Call</a><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Stein+Locksmiths%2C+89-66+162nd+St%2C+Jamaica%2C+NY+11432" target="_blank" rel="noopener">Directions</a></div>
+<script>
+(function(){
+  var table=document.querySelector('#hours table.wk');
+  if(table){var rows=table.querySelectorAll('tbody tr');var i=(new Date().getDay()+6)%7;if(rows[i]) rows[i].classList.add('today');}
+  var btn=document.querySelector('.menu-btn'); var nav=document.getElementById('site-nav'); if(!btn||!nav) return;
+  function setOpen(open){btn.setAttribute('aria-expanded', open?'true':'false'); btn.setAttribute('aria-label', open?'Close menu':'Open menu'); nav.classList.toggle('is-open', open); if(open){var first=nav.querySelector('a'); if(first) first.focus();}}
+  btn.addEventListener('click', function(){ setOpen(btn.getAttribute('aria-expanded')!=='true'); });
+  nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setOpen(false); }); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && btn.getAttribute('aria-expanded')==='true'){ setOpen(false); btn.focus(); }});
+  document.addEventListener('click', function(e){ if(btn.getAttribute('aria-expanded')!=='true') return; if(!nav.contains(e.target) && !btn.contains(e.target)) setOpen(false); });
+})();
+</script>
 </body>
 </html>
