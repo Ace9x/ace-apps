@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 30, 4:22 PM ET",
+ "updated": "Dec 30, 4:47 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Updating the studio site and organizing teams"
+   "task": "Applying final polish to the studio site"
   },
   {
    "id": "finishing-touches",
@@ -16,7 +16,7 @@
    "role": "",
    "color": "#14b8a6",
    "status": "idle",
-   "task": "Done: weekly app review sweep"
+   "task": "Done: studio polish notes saved"
   },
   {
    "id": "game-creator",
