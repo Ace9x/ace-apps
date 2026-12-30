@@ -1,22 +1,22 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 25, 9:45 AM ET",
+ "updated": "Dec 30, 3:19 PM ET",
  "bots": [
   {
    "id": "manager",
    "name": "Chief of Staff",
    "role": "Manager",
    "color": "#e0a03a",
-   "status": "waiting",
-   "task": "Waiting: partner form needs picks and logo"
+   "status": "working",
+   "task": "Preparing four job applications"
   },
   {
    "id": "finishing-touches",
    "name": "Finishing Touches",
    "role": "",
    "color": "#14b8a6",
-   "status": "idle",
-   "task": "Done: auto studio QA and finishing pass"
+   "status": "working",
+   "task": "Running weekly app review sweep"
   },
   {
    "id": "game-creator",
@@ -48,7 +48,7 @@
    "role": "",
    "color": "#06b6d4",
    "status": "idle",
-   "task": "Done: carrier leads and rate packet saved",
+   "task": "Done: carrier replies checked, drafts ready",
    "helpers": [
     {
      "id": "carrier-lead-sourcing",
@@ -77,8 +77,8 @@
    "name": "Financial Investments",
    "role": "",
    "color": "#f472b6",
-   "status": "idle",
-   "task": "Done: grant packages prepared",
+   "status": "working",
+   "task": "Listing grants closing by mid-January",
    "helpers": [
     {
      "id": "grant-funding-scout",
@@ -176,8 +176,8 @@
    "name": "E-coms",
    "role": "",
    "color": "#eab308",
-   "status": "idle",
-   "task": "Done: store products prepared",
+   "status": "working",
+   "task": "Fixing store website template issues",
    "helpers": [
     {
      "id": "payhip-product-builder",
