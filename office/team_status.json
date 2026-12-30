@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 30, 3:19 PM ET",
+ "updated": "Dec 30, 3:47 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,15 +8,15 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Preparing four job applications"
+   "task": "Reviewing tagged posts on X"
   },
   {
    "id": "finishing-touches",
    "name": "Finishing Touches",
    "role": "",
    "color": "#14b8a6",
-   "status": "working",
-   "task": "Running weekly app review sweep"
+   "status": "idle",
+   "task": "Done: weekly app review sweep"
   },
   {
    "id": "game-creator",
@@ -77,8 +77,8 @@
    "name": "Financial Investments",
    "role": "",
    "color": "#f472b6",
-   "status": "working",
-   "task": "Listing grants closing by mid-January",
+   "status": "idle",
+   "task": "Done: grant deadlines list saved",
    "helpers": [
     {
      "id": "grant-funding-scout",
@@ -176,8 +176,8 @@
    "name": "E-coms",
    "role": "",
    "color": "#eab308",
-   "status": "working",
-   "task": "Fixing store website template issues",
+   "status": "idle",
+   "task": "Done: store template fixes saved",
    "helpers": [
     {
      "id": "payhip-product-builder",
