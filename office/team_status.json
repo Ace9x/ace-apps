@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 30, 4:47 PM ET",
+ "updated": "Dec 30, 5:13 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Applying final polish to the studio site"
+   "task": "Coordinating the design rollout across the sites"
   },
   {
    "id": "finishing-touches",
