@@ -2,14 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ace Apps — Independent creative &amp; software studio, New York</title>
-<meta name="description" content="Ace Apps is an independent New York studio. Selected work includes RigRoute GPS, Keep It Pushin Cleaning Services, and the contractor website template. Contact Anthony Rodriguez at adjrodriguez94@gmail.com.">
+<meta name="description" content="Ace Apps is an independent New York studio. Selected work includes RigRoute GPS, Keep It Pushin Cleaning Services, and the contractor website template. Contact Ace Apps at adjrodriguez94@gmail.com.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230B0C0E'/><text x='16' y='22' text-anchor='middle' font-size='16' font-family='Arial' font-weight='800' fill='%23F3EFE6'>A</text></svg>">
 <meta name="theme-color" content="#0B0C0E">
 <link rel="preload" href="assets/fonts/syne-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/studio.css">
+<link rel="stylesheet" href="assets/styles.css">
+<script defer src="assets/motion.js"></script>
+<script defer src="assets/styles.js"></script>
 <script defer src="assets/studio.js"></script>
 <script defer src="assets/dispatch-intake.js"></script>
 </head>
@@ -23,6 +26,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav id="site-nav" aria-label="Main">
       <a href="#work">Work</a>
+      <a href="#websites">Styles</a>
       <a href="#ledger">Capabilities</a>
       <a href="#dispatch">Dispatch</a>
       <a href="#contact">Contact</a>
@@ -32,24 +36,32 @@
 </header>
 
 <main id="main">
-  <section class="hero band ink" aria-labelledby="hero-title">
+  <section class="hero band ink" aria-labelledby="hero-title" data-ribbon-scope>
     <div class="hair" aria-hidden="true"></div>
+    <svg class="ribbon" data-ribbon data-ribbon-intro viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path pathLength="1" d="M-80 210 C 220 60, 420 420, 640 300 S 980 40, 1120 260 S 1180 700, 900 640 S 600 860, 860 980" stroke="#C6A15B" stroke-width="54" opacity=".28"/></svg>
+    <div class="hobj" data-float aria-hidden="true"><div class="lean" data-lean><div class="bob">
+      <svg viewBox="0 0 220 280" role="presentation">
+        <rect x="10" y="10" width="200" height="260" fill="#14161A" stroke="#C6A15B" stroke-width="2"/>
+        <rect x="24" y="24" width="172" height="232" fill="none" stroke="rgba(243,239,230,.28)"/>
+        <text x="110" y="158" text-anchor="middle" font-family="Syne, Arial Black, sans-serif" font-weight="800" font-size="92" fill="#F3EFE6">A</text>
+      </svg>
+    </div></div></div>
     <div class="hero-grid">
       <div class="hero-main">
         <div class="kicker-row mono">
           <span>NYC · 40.7128° N</span>
-          <span data-nyc-clock>NYC · --:-- ET</span>
+          <span data-nyc-clock>New York</span>
           <span>Est. independent</span>
         </div>
         <div>
-          <p class="mono" style="margin-bottom:18px;color:var(--mute)">[00] Creative &amp; software studio</p>
-          <h1 id="hero-title"><span>The studio</span><span>that ships</span><span><em>in public.</em></span></h1>
+          <p class="mono" style="margin-bottom:18px;color:var(--mute)">Creative and software studio</p>
+          <h1 id="hero-title" data-split><span>The studio</span><span>that ships</span><span><em>in public.</em></span></h1>
         </div>
         <div>
-          <p class="hero-lead">Ace Apps designs and builds websites, products, and operating systems for working businesses. Client sites, truck-safe GPS, dispatch, and a live bot office — all shown working.</p>
+          <p class="hero-lead" data-reveal>Ace Apps designs and builds websites, products, and operating systems for working businesses. Client sites, truck-safe GPS, dispatch, and a live bot office — all shown working.</p>
           <div class="hero-actions" style="margin-top:22px">
-            <a class="btn fill" href="#work">Selected work</a>
-            <a class="btn" href="#contact">Start a project</a>
+            <a class="btn fill" data-magnet href="#work">Selected work</a>
+            <a class="btn" data-magnet href="#contact">Start a project</a>
           </div>
         </div>
       </div>
@@ -61,7 +73,6 @@
         <a href="#work"><span class="mono">[05]</span><span><b>Wicked Lyfe</b><small>Client work · apparel</small></span><span class="mono">↗</span></a>
         <a href="office/"><span class="mono">[06]</span><span><b>Live Bot Office</b><small>Running · Ace Apps operations floor</small></span><span class="mono">↗</span></a>
         <div class="hero-meta mono">
-          <span>Anthony Rodriguez</span>
           <span>Ace Apps · New York</span>
           <span>Taking new projects</span>
         </div>
@@ -84,7 +95,7 @@
     </a>
   </section>
 
-  <div class="marquee" aria-hidden="true">
+  <div class="marquee" tabindex="0" aria-label="Studio work, scrolling. Hover or focus to pause.">
     <div class="marquee-track">
       <span>RigRoute GPS</span><span>Keep It Pushin</span><span>Contractor template</span><span>CROC Mobile Coloring</span><span>Wicked Lyfe</span><span>Live Bot Office</span>
       <span>RigRoute GPS</span><span>Keep It Pushin</span><span>Contractor template</span><span>CROC Mobile Coloring</span><span>Wicked Lyfe</span><span>Live Bot Office</span>
@@ -92,12 +103,29 @@
   </div>
   <p class="sr">Selected work: RigRoute GPS, Keep It Pushin Cleaning Services, contractor template, CROC Mobile Coloring, Wicked Lyfe, Live Bot Office.</p>
 
+  <section class="svc" id="services" aria-labelledby="svc-t">
+    <div class="svc-h wrap">
+      <p class="mono">What we do</p>
+      <h2 id="svc-t" data-split>Four ways we <em>build.</em></h2>
+    </div>
+    <div data-stack>
+      <div class="panel p1"><div class="pin"><div class="w"><div><span class="num" aria-hidden="true">01</span><h3>Websites</h3><p>Multi-page, mobile-first sites that sell. Booking, maps, menus, and forms wired in, with code you own.</p><ul class="tk" data-ticks><li>Design system</li><li>Booking and forms</li><li>Scroll motion</li><li>Code you own</li></ul></div>
+      <div class="side"><svg class="pico" viewBox="0 0 300 220" aria-hidden="true"><rect x="10" y="10" width="280" height="200" fill="#F3EFE6" stroke="#0B0C0E" stroke-width="4"/><path d="M10 52h280" stroke="#0B0C0E" stroke-width="4"/><rect x="34" y="74" width="132" height="22" fill="#0B0C0E"/><rect x="34" y="106" width="96" height="12" fill="#5C584F"/><rect x="34" y="150" width="84" height="32" fill="#C6A15B"/><rect x="186" y="74" width="80" height="108" fill="#6E241C"/></svg></div></div></div></div>
+      <div class="panel p2"><div class="pin"><div class="w"><div><span class="num" aria-hidden="true">02</span><h3>Web apps</h3><p>Dashboards, booking engines, and dispatch tools that run a business. Real logins, real data, fast on any phone.</p><ul class="tk" data-ticks><li>Auth and accounts</li><li>Live maps</li><li>Payments-ready</li><li>Admin panels</li></ul></div>
+      <div class="side"><svg class="pico" viewBox="0 0 300 260" aria-hidden="true"><rect x="40" y="20" width="220" height="190" fill="#C6A15B" stroke="#F3EFE6" stroke-width="4"/><path d="M118 82 L86 115 L118 148 M182 82 L214 115 L182 148 M164 70 L136 160" fill="none" stroke="#0B0C0E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div></div>
+      <div class="panel p3"><div class="pin"><div class="w"><div><span class="num" aria-hidden="true">03</span><h3>Mobile</h3><p>Rider, driver, and customer apps under your brand, built to install from the browser and feel native.</p><ul class="tk" data-ticks><li>Installable PWA</li><li>Push-ready</li><li>Offline-friendly</li><li>Your logo, your colors</li></ul></div>
+      <div class="side"><svg class="pico" viewBox="0 0 220 360" aria-hidden="true" style="width:min(46%,200px)"><rect x="10" y="10" width="200" height="340" fill="#0B0C0E" stroke="#C6A15B" stroke-width="4"/><rect x="40" y="56" width="140" height="70" fill="#6E241C"/><rect x="40" y="140" width="100" height="14" fill="#F3EFE6"/><rect x="40" y="164" width="140" height="14" fill="#B7B1A6"/><rect x="40" y="270" width="140" height="40" fill="#C6A15B"/></svg></div></div></div></div>
+      <div class="panel p4"><div class="pin"><div class="w"><div><span class="num" aria-hidden="true">04</span><h3>Launch</h3><p>Hosting, domain, analytics, and plain-English updates. You see a working preview early and every change after.</p><ul class="tk" data-ticks><li>Domain and HTTPS</li><li>Analytics</li><li>SEO basics</li><li>Ongoing care</li></ul></div>
+      <div class="side"><svg class="pico" viewBox="0 0 240 300" aria-hidden="true" style="width:min(52%,230px)"><path d="M120 14 C172 50 186 120 168 196 L72 196 C54 120 68 50 120 14Z" fill="#F3EFE6" stroke="#C6A15B" stroke-width="4"/><circle cx="120" cy="102" r="24" fill="#6E241C"/><path d="M72 150 L34 210 L78 206 Z M168 150 L206 210 L162 206 Z" fill="#B85A32"/><path d="M92 206 Q120 290 148 206" fill="#C6A15B"/></svg></div></div></div></div>
+    </div>
+  </section>
+
   <section class="band ink sec" id="work" aria-labelledby="work-title">
     <div class="wrap sec-head">
       <p class="mono">[01] Index</p>
       <div>
-        <h2 id="work-title">Selected <em>work.</em></h2>
-        <p class="lede" style="margin-top:16px">Live pieces from the studio. Open a title to visit the real site.</p>
+        <h2 id="work-title" data-split>Selected <em>work.</em></h2>
+        <p class="lede" data-reveal style="margin-top:16px">Live pieces from the studio. Open a title to visit the real site.</p>
       </div>
     </div>
     <div class="work">
@@ -115,7 +143,7 @@
           <span class="work-go">OPEN ↗</span>
         </a>
         <div class="work-mobile">
-          <img src="img/map.webp" width="560" height="1211" alt="RigRoute GPS live map over New York and New Jersey">
+          <img class="shot-phone" src="img/map.webp" width="560" height="1211" alt="RigRoute GPS live map over New York and New Jersey">
           <div class="pad"><p>Truck-safe GPS for professional drivers. Routes sized to the rig, free in the phone browser.</p><a class="btn" href="https://ace9x.github.io/truckers-gps/" target="_blank" rel="noopener">Open RigRoute GPS</a></div>
         </div>
 
@@ -132,7 +160,7 @@
           <span class="work-go">OPEN ↗</span>
         </a>
         <div class="work-mobile">
-          <img src="img/keep-it-pushin.webp" width="1440" height="900" alt="Keep It Pushin Cleaning Services homepage">
+          <img class="shot-desk" src="img/keep-it-pushin.webp" width="1440" height="900" alt="Keep It Pushin Cleaning Services homepage">
           <div class="pad"><p>Residential cleaning site for Keep It Pushin Cleaning Services LLC, with booking and a live estimate.</p><a class="btn" href="https://ace9x.github.io/keep-it-pushin/" target="_blank" rel="noopener">Open Keep It Pushin</a></div>
         </div>
 
@@ -149,7 +177,7 @@
           <span class="work-go">OPEN ↗</span>
         </a>
         <div class="work-mobile">
-          <img src="img/contractor.webp" width="1440" height="900" alt="Ace Apps contractor website template demo">
+          <img class="shot-desk" src="img/contractor.webp" width="1440" height="900" alt="Ace Apps contractor website template demo">
           <div class="pad"><p>Three live contractor styles from one settings file. Demo content uses a placeholder name and phone.</p><a class="btn" href="https://ace9x.github.io/contractor-template/" target="_blank" rel="noopener">Open contractor template</a></div>
         </div>
 
@@ -166,7 +194,7 @@
           <span class="work-go">OPEN ↗</span>
         </a>
         <div class="work-mobile">
-          <img src="img/styles/croc.webp" width="960" height="600" alt="CROC Mobile Coloring homepage">
+          <img class="shot-style" src="img/styles/croc.webp" width="960" height="600" alt="CROC Mobile Coloring homepage">
           <div class="pad"><p>Interior and exterior painting site with free estimates and tap-to-call.</p><a class="btn" href="https://ace9x.github.io/croc-mobile-coloring/" target="_blank" rel="noopener">Open CROC Mobile Coloring</a></div>
         </div>
 
@@ -183,7 +211,7 @@
           <span class="work-go">OPEN ↗</span>
         </a>
         <div class="work-mobile">
-          <img src="img/styles/wickedlyfe.webp" width="960" height="600" alt="Wicked Lyfe apparel store homepage">
+          <img class="shot-style" src="img/styles/wickedlyfe.webp" width="960" height="600" alt="Wicked Lyfe apparel store homepage">
           <div class="pad"><p>Apparel store with product pages, merch, and brand visuals.</p><a class="btn" href="https://ace9x.github.io/wickedlyfe/" target="_blank" rel="noopener">Open Wicked Lyfe</a></div>
         </div>
 
@@ -200,7 +228,7 @@
           <span class="work-go">OPEN ↗</span>
         </a>
         <div class="work-mobile">
-          <img src="img/office.webp" width="1440" height="900" alt="Ace Apps Live Bot Office operations floor">
+          <img class="shot-desk" src="img/office.webp" width="1440" height="900" alt="Ace Apps Live Bot Office operations floor">
           <div class="pad"><p>Watch the studio’s AI operations team at work.</p><a class="btn" href="office/">Open Live Bot Office</a></div>
         </div>
       </div>
@@ -222,14 +250,73 @@
       <a href="https://ace9x.github.io/portfolio/apparel/" target="_blank" rel="noopener"><img src="img/styles/strayline.webp" width="960" height="600" alt="Strayline concept apparel site" loading="lazy"><span><b>Strayline</b><small>Concept · Motion</small></span></a>
       <a href="https://ace9x.github.io/portfolio/restaurant/" target="_blank" rel="noopener"><img src="img/styles/restaurant.webp" width="960" height="600" alt="Brasa and Fig restaurant concept site" loading="lazy"><span><b>Brasa &amp; Fig</b><small>Concept site</small></span></a>
       <a href="https://ace9x.github.io/contractor-template/classic/" target="_blank" rel="noopener"><img src="img/styles/ct-classic.webp" width="960" height="600" alt="Contractor classic template demo" loading="lazy"><span><b>Contractor · Classic</b><small>Template demo</small></span></a>
-      <a href="https://ace9x.github.io/rocapulco-supreme-web/" target="_blank" rel="noopener"><img src="img/rocap-rider.webp" width="420" height="908" alt="Rocapulco Supreme rider app" loading="lazy"><span><b>Car Service app</b><small>Live demo · White-label</small></span></a>
+      <a href="https://ace9x.github.io/rocapulco-supreme-web/" target="_blank" rel="noopener"><img class="shot-phone" src="img/rocap-rider.webp" width="420" height="908" alt="Rocapulco Supreme rider app" loading="lazy"><span><b>Car Service app</b><small>Live demo · White-label</small></span></a>
     </div>
+  </section>
+
+  <section id="websites" data-styles aria-labelledby="styles-title">
+    <div class="wrap">
+      <p class="mono">Websites and web apps</p>
+      <h2 id="styles-title" data-split>Many <em>styles.</em></h2>
+      <p class="lede" data-reveal>A range of live sites — client work, concept sites, templates and products. Browse the row, then open any piece.</p>
+    </div>
+    <div class="st">
+      <div class="st-glow" aria-hidden="true"></div>
+      <canvas class="st-fx" aria-hidden="true"></canvas>
+      <div class="st-stage">
+        <div class="st-monitor">
+          <div class="st-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="st-screen"></div>
+          <div class="st-copy">
+            <p class="st-kicker">Client work</p>
+            <h3 class="st-name"><i>Dark streetwear</i> Wicked Lyfe</h3>
+            <p class="st-desc">Apparel store for a real client. Product pages, merch and brand visuals.</p>
+            <a class="btn fill st-open" href="https://ace9x.github.io/wickedlyfe/" target="_blank" rel="noopener">Open live site</a>
+          </div>
+        </div>
+      </div>
+      <div class="st-film-wrap">
+        <div class="st-film"><a class="st-tile" href="https://ace9x.github.io/wickedlyfe/" target="_blank" rel="noopener" data-style="Dark streetwear" data-name="Wicked Lyfe" data-desc="Apparel store for a real client. Product pages, merch and brand visuals." data-tag="Client work" data-glow="#c8102e" data-img="img/styles/wickedlyfe.webp"><img src="img/styles/wickedlyfe.webp" width="960" height="600" alt=""><span><b>Dark streetwear</b><small>Wicked Lyfe</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/keep-it-pushin/glow/" target="_blank" rel="noopener" data-style="Night-shift clean" data-name="Keep It Pushin" data-desc="Booking, Google sign-in accounts, receipts and invoices, an owner dashboard and Stripe payments." data-tag="Client work" data-glow="#7af3ff" data-img="img/styles/keep-it-pushin.webp"><img src="img/styles/keep-it-pushin.webp" width="960" height="600" alt=""><span><b>Night-shift clean</b><small>Keep It Pushin</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/portfolio/apparel/" target="_blank" rel="noopener" data-style="Kinetic apparel" data-name="Strayline" data-desc="Streetwear drop with kinetic type, a scroll-drawn ribbon, tilting product cards and a pinned lookbook runway." data-tag="Concept · Motion" data-glow="#e23d2b" data-img="img/styles/strayline.webp"><img src="img/styles/strayline.webp" width="960" height="600" alt=""><span><b>Kinetic apparel</b><small>Strayline</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/portfolio/pharmacy/" target="_blank" rel="noopener" data-style="Clinical Swiss" data-name="Linden &amp; Vale Pharmacy" data-desc="Clean clinical typography, a refill-request form, an embedded booking widget and a map. Also built as a WordPress block theme." data-tag="Concept · WordPress" data-glow="#3d6b8a" data-img="img/styles/pharmacy.webp"><img src="img/styles/pharmacy.webp" width="960" height="600" alt=""><span><b>Clinical Swiss</b><small>Linden &amp; Vale Pharmacy</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/portfolio/restaurant/" target="_blank" rel="noopener" data-style="Warm editorial" data-name="Brasa &amp; Fig" data-desc="A restaurant site with a wood-fire kitchen story, a tabbed menu and a reservation flow." data-tag="Concept site" data-glow="#c45c26" data-img="img/styles/restaurant.webp"><img src="img/styles/restaurant.webp" width="960" height="600" alt="" loading="lazy"><span><b>Warm editorial</b><small>Brasa &amp; Fig</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/portfolio/barbershop/" target="_blank" rel="noopener" data-style="Dark luxe" data-name="Ironwood Barber Co." data-desc="Bold dark luxe with a priced service menu, a gallery and three-step booking." data-tag="Concept site" data-glow="#c9a227" data-img="img/styles/barber.webp"><img src="img/styles/barber.webp" width="960" height="600" alt="" loading="lazy"><span><b>Dark luxe</b><small>Ironwood Barber Co.</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/portfolio/accounting/" target="_blank" rel="noopener" data-style="Refined minimal" data-name="Hartley &amp; Rowe Accounting" data-desc="A calm professional firm site with fixed-fee pricing and a consult form." data-tag="Concept site" data-glow="#6b7c6e" data-img="img/styles/cpa.webp"><img src="img/styles/cpa.webp" width="960" height="600" alt="" loading="lazy"><span><b>Refined minimal</b><small>Hartley &amp; Rowe Accounting</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/portfolio/shop/" target="_blank" rel="noopener" data-style="Soft modern shop" data-name="Fern &amp; Fable" data-desc="A soft modern shop with a product grid, a product page and a bag." data-tag="Concept site" data-glow="#8aa37a" data-img="img/styles/shop.webp"><img src="img/styles/shop.webp" width="960" height="600" alt="" loading="lazy"><span><b>Soft modern shop</b><small>Fern &amp; Fable</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/contractor-template/classic/" target="_blank" rel="noopener" data-style="Black &amp; gold trades" data-name="Contractor · Classic" data-desc="A one-page painter and contractor template. Black and gold, full-photo hero, tap-to-call and a free-estimate form." data-tag="Template" data-glow="#c9a227" data-img="img/styles/ct-classic.webp"><img src="img/styles/ct-classic.webp" width="960" height="600" alt="" loading="lazy"><span><b>Black &amp; gold trades</b><small>Contractor · Classic</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/contractor-template/color-burst/" target="_blank" rel="noopener" data-style="Bold poster color" data-name="Contractor · Color Burst" data-desc="The same contractor template in bold poster colors, with a tap-to-repaint color lab." data-tag="Template" data-glow="#4d6dff" data-img="img/styles/ct-burst.webp"><img src="img/styles/ct-burst.webp" width="960" height="600" alt="" loading="lazy"><span><b>Bold poster color</b><small>Contractor · Color Burst</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/contractor-template/editorial/" target="_blank" rel="noopener" data-style="Magazine trades" data-name="Contractor · Editorial" data-desc="A calm magazine-style contractor template with a before-and-after paint slider." data-tag="Template" data-glow="#1f7a6b" data-img="img/styles/ct-editorial.webp"><img src="img/styles/ct-editorial.webp" width="960" height="600" alt="" loading="lazy"><span><b>Magazine trades</b><small>Contractor · Editorial</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/croc-mobile-coloring/" target="_blank" rel="noopener" data-style="Home-service color" data-name="CROC Mobile Coloring" data-desc="A painting and house-services site for a real client in the New York area." data-tag="Client work" data-glow="#d4a017" data-img="img/styles/croc.webp"><img src="img/styles/croc.webp" width="960" height="600" alt="" loading="lazy"><span><b>Home-service color</b><small>CROC Mobile Coloring</small><span class="sr"> (opens in a new tab)</span></span></a>
+<a class="st-tile" href="https://ace9x.github.io/truckers-gps/" target="_blank" rel="noopener" data-style="Utility product" data-name="RigRoute" data-desc="Free truck-safe GPS for drivers: routing, voice turn-by-turn, truck stops and an HOS helper." data-tag="Live product" data-glow="#06c167" data-img="img/styles/rigroute.webp"><img src="img/styles/rigroute.webp" width="960" height="600" alt="" loading="lazy"><span><b>Utility product</b><small>RigRoute</small><span class="sr"> (opens in a new tab)</span></span></a></div>
+      </div>
+    </div>
+    <div class="wrap"><p class="st-note" data-reveal>Concept sites are fictional businesses built to show range. They aren't paid client work. The contractor pages are live demos of a three-style template. <a href="https://ace9x.github.io/portfolio/">See all concept sites</a> · <a href="mailto:adjrodriguez94@gmail.com?subject=Website%20project">Start a website project</a></p></div>
   </section>
 
   <section class="statement" aria-label="Studio statement">
     <div class="wrap">
       <p class="mono">New York · Independent</p>
-      <h2>Built for working businesses.<br><em>Shown live, not staged.</em></h2>
+      <h2 data-split>Built for working businesses.<br><em>Shown live, not staged.</em></h2>
+    </div>
+  </section>
+
+  <section class="mission" id="mission" aria-labelledby="mission-title">
+    <div class="wrap">
+      <p class="mono">Our mission</p>
+      <h2 id="mission-title" data-split>Build apps. Show our work. <em>Help others.</em></h2>
+      <p class="vp" data-reveal>Ace Apps builds websites and apps for small businesses, plus practical tools for truck drivers, car service bases and the people who keep transport moving. Every product is shown working in public.</p>
+      <p class="mono" style="margin-top:36px">Our vision</p>
+      <h3 data-reveal>Tools for drivers and transport businesses, run by AI.</h3>
+      <p class="vp" data-reveal>RigRoute is one system: free truck-safe GPS, plus RigRoute Dispatch to find paying loads. The Car Service app gives livery bases their own branded rider, driver and dispatch apps. EdgePro applies the same research discipline to sports data. Ace Apps ships and tests all of it with an AI-run operations team.</p>
+      <div class="vgrid" data-reveal>
+        <a class="vc" href="#websites"><span>Taking projects</span><b>Websites and web apps</b></a>
+        <a class="vc" href="#rigroute"><span>Live · free</span><b>RigRoute GPS</b></a>
+        <a class="vc" href="#dispatch"><span>Part of RigRoute</span><b>RigRoute Dispatch</b></a>
+        <a class="vc" href="#carservice"><span>Live demo</span><b>Car Service app</b></a>
+        <a class="vc" href="#edgepro"><span>In development</span><b>EdgePro</b></a>
+        <a class="vc" href="office/"><span>Running</span><b>Live Bot Office</b></a>
+      </div>
     </div>
   </section>
 
@@ -238,8 +325,8 @@
       <div class="sec-head">
         <p class="mono">[02] Ledger</p>
         <div>
-          <h2 id="ledger-title">Capabilities <em>&amp; pricing.</em></h2>
-          <p class="lede" style="margin-top:16px">Published terms only. Website and app work is quoted per project after a first call.</p>
+          <h2 id="ledger-title" data-split>Capabilities <em>&amp; pricing.</em></h2>
+          <p class="lede" data-reveal style="margin-top:16px">Published terms only. Website and app work is quoted per project after a first call.</p>
         </div>
       </div>
       <table class="ledger">
@@ -247,37 +334,37 @@
           <tr><th>No.</th><th>Capability</th><th>What you get</th><th>Terms</th></tr>
         </thead>
         <tbody>
-          <tr>
+          <tr data-reveal>
             <td>[01]</td>
             <td><b>Websites</b><p>Multi-page, mobile-first sites. Booking, maps, menus, forms, and code you own.</p></td>
             <td>Design, build, launch, plain-English updates.</td>
             <td class="terms">Quoted per project</td>
           </tr>
-          <tr>
+          <tr data-reveal>
             <td>[02]</td>
             <td><b>Web apps</b><p>Booking engines, dashboards, accounts, and tools that run a business on a phone.</p></td>
             <td>Auth, live data, admin, payments-ready flows.</td>
             <td class="terms">Quoted per project</td>
           </tr>
-          <tr>
+          <tr data-reveal>
             <td>[03]</td>
             <td><b>RigRoute GPS</b><p>Truck-safe routing, hazards, HOS helper, and Ask RigRoute. No account, no download.</p></td>
             <td>Free for drivers. HOS helper is informational, not a certified ELD.</td>
             <td class="terms">$0 for drivers</td>
           </tr>
-          <tr>
+          <tr data-reveal>
             <td>[04]</td>
             <td><b>RigRoute Dispatch</b><p>Load sourcing, rate negotiation, booking, and paperwork for owner-operators.</p></td>
             <td>No forced dispatch. No upfront fee. No lock-in. You approve every load.</td>
             <td class="terms">5% of linehaul</td>
           </tr>
-          <tr>
+          <tr data-reveal>
             <td>[05]</td>
             <td><b>Car service app</b><p>White-label rider, driver, and dispatch apps under a base’s own name and fares.</p></td>
             <td>Live demo for Rocapulco Supreme. License terms on request.</td>
             <td class="terms">License · on request</td>
           </tr>
-          <tr>
+          <tr data-reveal>
             <td>[06]</td>
             <td><b>Launch &amp; care</b><p>Domain, HTTPS, analytics, SEO basics, and ongoing changes after the first preview.</p></td>
             <td>Working preview early. You see every change.</td>
@@ -292,15 +379,15 @@
     <div class="split">
       <div class="copy">
         <p class="mono">[03] Product</p>
-        <h2 class="display" id="rig-title" style="font-size:clamp(40px,6vw,84px);margin:12px 0 16px">The GPS that knows you’re driving a <em>truck.</em></h2>
-        <p class="lede">Truck-safe routes around low bridges, tight turns, and no-truck streets, free in the phone browser.</p>
+        <h2 class="display" id="rig-title" data-split style="font-size:clamp(40px,6vw,84px);margin:12px 0 16px">The GPS that knows you’re driving a <em>truck.</em></h2>
+        <p class="lede" data-reveal>Truck-safe routes around low bridges, tight turns, and no-truck streets, free in the phone browser.</p>
         <ul class="feat">
           <li>Routes sized to the rig: height, weight, length, and axles</li>
           <li>Shared live hazards, with drivers voting still-there or gone</li>
           <li>Hours-of-service helper — informational, not a certified ELD</li>
           <li>Ask RigRoute, an AI helper for road questions</li>
         </ul>
-        <p class="note">For truck drivers, owner-operators, and small fleets.</p>
+        <p class="note">For truck drivers, owner-operators, and small fleets. No account, no download, $0. RigRoute Dispatch finds the loads when you want them. The GPS stays free if you never dispatch.</p>
         <div class="actions">
           <a class="btn fill" href="https://ace9x.github.io/truckers-gps/" target="_blank" rel="noopener">Start driving free</a>
           <a class="btn" href="#get-dispatched">Get dispatched</a>
@@ -315,8 +402,8 @@
       <div class="sec-head">
         <p class="mono">[04] Dispatch</p>
         <div>
-          <h2 id="dispatch-title">Dispatch that keeps the truck <em>loaded.</em></h2>
-          <p class="lede" style="margin-top:16px">RigRoute Dispatch sits with the free GPS. We find the loads, fight for the rate, and handle the paperwork. 5% of linehaul. You approve every load.</p>
+          <h2 id="dispatch-title" data-split>Dispatch that keeps the truck <em>loaded.</em></h2>
+          <p class="lede" data-reveal style="margin-top:16px">RigRoute Dispatch sits with the free GPS. We find the loads, fight for the rate, and handle the paperwork. 5% of linehaul. You approve every load.</p>
         </div>
       </div>
       <ul class="feat">
@@ -325,7 +412,13 @@
         <li>Booking, appointments, and daily schedules</li>
         <li>Rate cons, BOLs, proof of delivery, invoicing, and factoring paperwork</li>
       </ul>
-      <p class="note">Or call <a href="tel:+19175734181">917-573-4181</a>.</p>
+      <ol class="steps" data-reveal>
+        <li><i>1</i><div><b>Tell us your truck and lanes</b><span>Equipment, home base, where you want to run</span></div></li>
+        <li><i>2</i><div><b>We find and negotiate loads</b><span>Brokers and shippers, rate agreed before you roll</span></div></li>
+        <li><i>3</i><div><b>You approve, we book</b><span>Nothing is booked until you say yes</span></div></li>
+        <li><i>4</i><div><b>Deliver, we bill</b><span>Rate con, BOL, POD, invoice and factoring paperwork</span></div></li>
+      </ol>
+      <p class="note">No forced dispatch. No upfront fee. No lock-in. Or call <a href="tel:+19175734181">917-573-4181</a>.</p>
     </div>
     <div class="wrap" id="get-dispatched" style="padding-bottom:72px">
       <form id="carrier" class="intake" novalidate>
@@ -393,41 +486,61 @@
     </div>
   </section>
 
-  <section class="band stone sec" id="more" aria-labelledby="more-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="mono">[05] Also in the studio</p>
-        <div>
-          <h2 id="more-title">More live <em>systems.</em></h2>
+  <section class="band ink" id="carservice" aria-labelledby="car-title">
+    <div class="split">
+      <div class="copy">
+        <p class="mono">[05] Car Service app</p>
+        <h2 class="display" id="car-title" data-split style="font-size:clamp(40px,6vw,84px);margin:12px 0 16px">Your base’s own branded <em>app.</em></h2>
+        <p class="lede" data-reveal>Rider app, driver app, and dispatch console under your base’s name and colors, with upfront fares and real human dispatch.</p>
+        <ul class="feat">
+          <li>Rider app: GPS pickup, upfront locked fare, live car on the map, ride PIN, receipts and ratings</li>
+          <li>Driver app: ride offers with fare and $/mile before accepting, turn-by-turn navigation, airport queues, earnings</li>
+          <li>Dispatch console: live driver map, trip queue, one-tap assign and phone bookings</li>
+          <li>Your fares and rules: flat airport rates, no-surge option, English and Spanish, installs from the browser</li>
+        </ul>
+        <p class="note">For car service and livery bases that want their own app. Launch client: Rocapulco Supreme.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://ace9x.github.io/rocapulco-supreme-web/" target="_blank" rel="noopener">See the live demo</a>
+          <a class="btn" href="mailto:adjrodriguez94@gmail.com?subject=Branded%20app%20for%20my%20base">Get one for your base</a>
         </div>
       </div>
-      <table class="ledger">
-        <tbody>
-          <tr>
-            <td>[01]</td>
-            <td><b>Car Service app</b><p>Rider app, driver app, and dispatch console under a base’s name. Launch client: Rocapulco Supreme.</p></td>
-            <td class="terms"><a href="https://ace9x.github.io/rocapulco-supreme-web/" target="_blank" rel="noopener">See the live demo</a></td>
-          </tr>
-          <tr>
-            <td>[02]</td>
-            <td><b>EdgePro</b><p>Sports research desk for adults 21+. Live scores, odds context, and a written grade on every pick. Research tools only — not a sportsbook. Gambling problem? Call 1-800-GAMBLER.</p></td>
-            <td class="terms">In development</td>
-          </tr>
-          <tr>
-            <td>[03]</td>
-            <td><b>Live Bot Office</b><p>Ace Apps runs building, QA, security checks, and research with a live AI operations team. Watch the floor.</p></td>
-            <td class="terms"><a href="office/">Open the office</a></td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="vis">
+        <div class="trio">
+          <img src="img/rocap-rider.webp" width="420" height="908" loading="lazy" alt="Rocapulco Supreme rider app home screen with Book a ride button">
+          <img src="img/rocap-dispatch.webp" width="420" height="908" loading="lazy" alt="Rocapulco Dispatch Center with ride queue and assign buttons">
+          <img src="img/rocap-driver.webp" width="420" height="908" loading="lazy" alt="Driver app showing JFK queue position and shift checklist">
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="band ink" id="contact" aria-labelledby="contact-title">
+  <section class="band stone" id="edgepro" aria-labelledby="edge-title">
+    <div class="split">
+      <div class="copy">
+        <p class="mono">[06] EdgePro</p>
+        <h2 class="display" id="edge-title" data-split style="font-size:clamp(40px,6vw,84px);margin:12px 0 16px">Sports research with discipline <em>built in.</em></h2>
+        <p class="lede" data-reveal>Live scores, odds context, and a strict grade on every pick, in one fast screen.</p>
+        <ul class="feat">
+          <li>Live scores across MLB, NFL, NBA, NHL, WNBA, college and soccer</li>
+          <li>Odds context from public market data</li>
+          <li>Desk grade: a written, repeatable grading system for every pick</li>
+          <li>Bet tracker and record, so results are honest</li>
+        </ul>
+        <p class="note">For adults 21+ who research sports. Research tools only, not a sportsbook. EdgePro never takes bets. Gambling problem? Call 1-800-GAMBLER.</p>
+        <div class="actions">
+          <a class="btn fill" href="mailto:adjrodriguez94@gmail.com?subject=EdgePro%20early%20access">Request early access</a>
+        </div>
+      </div>
+      <div class="vis"><img src="img/edge.webp" width="420" height="917" loading="lazy" alt="EdgePro live scoreboard screen with NBA games"></div>
+    </div>
+  </section>
+
+  <section class="band ink" id="contact" aria-labelledby="contact-title" data-ribbon-scope>
+    <svg class="ribbon" data-ribbon viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path pathLength="1" d="M1500 120 C 1180 40, 1060 420, 820 360 S 420 80, 260 300 S 420 760, 700 700 S 1100 620, 1500 760" stroke="#C6A15B" stroke-width="48" opacity=".22"/></svg>
     <div class="contact-grid">
       <div class="contact-id">
-        <p class="mono">[06] Contact</p>
-        <h2 class="display" id="contact-title">Write the <em>studio.</em></h2>
+        <p class="mono">[07] Contact</p>
+        <h2 class="display" id="contact-title" data-split>Write the <em>studio.</em></h2>
         <div class="who">
           <p class="mono">Anthony Rodriguez</p>
           <p>Ace Apps · New York</p>
@@ -457,7 +570,7 @@
             </label>
             <label>What should we build?<textarea name="message" required minlength="8" maxlength="1200" rows="5"></textarea></label>
             <label class="hp">Company website<input name="website" tabindex="-1" autocomplete="off"></label>
-            <div class="actions"><button class="btn fill" type="submit">Send inquiry</button></div>
+            <div class="actions"><button class="btn fill" data-magnet type="submit">Send inquiry</button></div>
             <p id="inquiry-status" class="form-status" role="status"></p>
             <div id="inquiry-fallback" class="fallback" hidden>
               <p>Email the same note to the studio desk.</p>
@@ -477,7 +590,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Ace Apps · Anthony Rodriguez · New York</span>
+    <span>© 2026 Ace Apps · New York</span>
     <span>RigRoute HOS helper is informational, not a certified ELD. EdgePro is research only, 21+.</span>
   </div>
 </footer>

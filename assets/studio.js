@@ -1,16 +1,36 @@
 (function () {
   const nav = document.querySelector(".nav");
   const menuBtn = document.querySelector(".menu-btn");
+
+  function setMenu(open) {
+    if (!nav || !menuBtn) return;
+    nav.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    if (!open) menuBtn.focus();
+  }
+
   if (menuBtn && nav) {
     menuBtn.addEventListener("click", function () {
-      const open = nav.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      setMenu(!nav.classList.contains("open"));
     });
     nav.querySelectorAll("nav a").forEach(function (a) {
       a.addEventListener("click", function () {
         nav.classList.remove("open");
         menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open menu");
       });
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("open")) {
+        event.preventDefault();
+        setMenu(false);
+      }
+    });
+    document.addEventListener("pointerdown", function (event) {
+      if (!nav.classList.contains("open")) return;
+      if (nav.contains(event.target)) return;
+      setMenu(false);
     });
   }
 
@@ -28,6 +48,24 @@
     };
     tick();
     setInterval(tick, 30000);
+  }
+
+  const sectionLinks = Array.from(document.querySelectorAll('.nav nav a[href^="#"]'));
+  const sections = sectionLinks
+    .map(function (link) { return document.querySelector(link.getAttribute("href")); })
+    .filter(Boolean);
+  if (sections.length && "IntersectionObserver" in window) {
+    const spy = new IntersectionObserver(function (entries) {
+      const visible = entries
+        .filter(function (entry) { return entry.isIntersecting; })
+        .sort(function (a, b) { return b.intersectionRatio - a.intersectionRatio; })[0];
+      if (!visible) return;
+      sectionLinks.forEach(function (link) {
+        if (link.getAttribute("href") === "#" + visible.target.id) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    }, { rootMargin: "-30% 0px -55% 0px", threshold: [0.1, 0.25, 0.5] });
+    sections.forEach(function (section) { spy.observe(section); });
   }
 
   const items = Array.from(document.querySelectorAll("[data-work]"));
