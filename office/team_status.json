@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 30, 5:43 PM ET",
+ "updated": "Dec 30, 9:17 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Coordinating the design rollout across the sites"
+   "task": "Coordinating site reviews and street realism work"
   },
   {
    "id": "finishing-touches",
@@ -16,7 +16,7 @@
    "role": "",
    "color": "#14b8a6",
    "status": "working",
-   "task": "Reviewing the poker trainer design"
+   "task": "Reviewing the truck route app redesign"
   },
   {
    "id": "game-creator",
@@ -24,7 +24,7 @@
    "role": "",
    "color": "#8b5cf6",
    "status": "idle",
-   "task": "On hold: story chapter 2 left unpushed"
+   "task": "Done: street realism checklist saved"
   },
   {
    "id": "music",
@@ -208,7 +208,7 @@
    "role": "",
    "color": "#10b981",
    "status": "idle",
-   "task": "Done: growth pitches saved",
+   "task": "Done: growth package saved",
    "helpers": [
     {
      "id": "cdl-school-fleet-outreach",
