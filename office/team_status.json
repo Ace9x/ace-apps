@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 30, 9:43 PM ET",
+ "updated": "Dec 30, 10:20 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,7 +8,7 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Coordinating street realism and site reviews"
+   "task": "Coordinating street realism fixes for the game"
   },
   {
    "id": "finishing-touches",
