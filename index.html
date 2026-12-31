@@ -234,6 +234,35 @@ html{scroll-padding-top:80px}
 .fine{margin:0;color:var(--mu);font-size:14px}
 .textbtn{justify-self:start;background:none;border:0;color:#ffb020;font-weight:800;padding:8px 0;cursor:pointer;font-size:15px}
 .intake .cta{margin-top:4px}
+/* Phone project sections stay calm. Desktop rules above are unchanged. */
+.feat-short,.phone-more,.phone-note{display:none}
+@media(max-width:899px){
+.proj{padding:72px 0 56px;scroll-margin-top:76px}
+.proj .pg{display:flex;flex-direction:column;align-items:stretch;gap:0}
+.proj .pg>div:first-child{display:contents}
+.proj .kick{order:1;margin-bottom:12px}
+.proj h2{order:2;line-height:1.08;max-width:none}
+.proj .vp{order:3;margin-top:16px;font-size:18px;line-height:1.45;max-width:none}
+.proj .vis{order:4;width:100%;margin:32px 0 4px}
+.proj .feat{display:none}
+.proj .feat-short{display:grid;order:5;gap:14px;margin:28px 0 0}
+.proj .feat-short li{line-height:1.45;padding-top:1px}
+.proj .phone-note{display:block;order:6;margin:18px 0 0;color:var(--mu);font-size:15px;line-height:1.5}
+.proj .cta{order:7;margin-top:28px}
+.proj .cta .btn:nth-child(n+2){display:none}
+.proj .who,.proj .terms,.proj .call{display:none}
+.proj .phone-more{display:block;order:8;margin-top:22px;border-top:1px solid var(--line);padding-top:6px}
+.proj .phone-more summary{cursor:pointer;padding:12px 0;font-weight:700;color:var(--c);list-style-position:inside}
+.proj .phone-more p{color:var(--mu);font-size:15px;line-height:1.5;margin:0 0 12px}
+.proj .phone-more a{color:var(--c);font-weight:700}
+.proj .ph2{max-width:none;width:100%;padding:0;border:0;border-radius:28px;background:transparent;box-shadow:0 24px 60px -28px var(--g)}
+.proj .ph2 img{border-radius:28px}
+.proj .trio{gap:8px;align-items:flex-end}
+.proj .trio .ph2{max-width:31%;padding:0;border-radius:18px;box-shadow:0 16px 36px -22px var(--g)}
+.proj .trio .ph2 img{border-radius:18px}
+.proj .trio .ph2:nth-child(1),.proj .trio .ph2:nth-child(3){transform:none}
+.proj .trio .ph2:nth-child(2){max-width:36%;margin-bottom:10px}
+}
 </style>
 <link rel="stylesheet" href="assets/styles.css">
 <script defer src="assets/motion.js"></script>
@@ -346,10 +375,12 @@ html{scroll-padding-top:80px}
 <div><p class="kick rv">01 · RigRoute · Live</p><h2 class="rv">The GPS that knows you're driving a truck.</h2>
 <p class="vp rv">Truck-safe routes around low bridges, tight turns and no-truck streets, free in your phone's browser.</p>
 <ul class="feat rv"><li>Routes sized to your rig: height, weight, length and axles</li><li>Shared live hazards, with drivers voting still-there or gone</li><li>Hours-of-service helper (informational, not a certified ELD)</li><li>Ask RigRoute, an AI helper for road questions</li></ul>
+<ul class="feat feat-short"><li>Routes sized to your truck</li><li>Live hazards drivers can confirm</li><li>Hours-of-service helper</li></ul>
 <p class="who rv"><b>For:</b> truck drivers, owner-operators and small fleets. No account, no download, $0.</p>
 <p class="who rv"><b>Same system:</b> <a href="#dispatch">RigRoute Dispatch</a> finds the loads when you want them. 5% of linehaul. You approve every load. The GPS stays free if you never dispatch.</p>
 <p class="who rv" style="border-color:#444"><b>Day one (Nov 4, 2026, our analytics):</b> 41 devices · 48 questions asked</p>
-<div class="cta rv"><a class="btn cbtn" href="https://ace9x.github.io/truckers-gps/">Start driving free →</a><a class="btn b2" href="#get-dispatched">Get dispatched →</a></div></div>
+<div class="cta rv"><a class="btn cbtn" href="https://ace9x.github.io/truckers-gps/">Start driving free →</a><a class="btn b2" href="#get-dispatched">Get dispatched →</a></div>
+<details class="phone-more"><summary>Details</summary><p><b>For:</b> truck drivers, owner-operators and small fleets. No account, no download, $0.</p><p><b>Same system:</b> <a href="#dispatch">RigRoute Dispatch</a> finds the loads when you want them. 5% of linehaul. You approve every load. The GPS stays free if you never dispatch.</p><p><b>Day one (Nov 4, 2026):</b> 41 devices · 48 questions asked.</p><p><a href="#get-dispatched">Get dispatched →</a></p></details></div>
 <div class="vis rv"><div class="ph2"><img src="img/route.webp" width="780" height="1688" loading="lazy" alt="RigRoute navigation with a truck route, next-turn sign, speed and speed limit"></div></div>
 </div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"><details class="bd rv"><summary>Full breakdown: RigRoute</summary><div class="bdg">
 <div><h4>Problem</h4><p>Consumer GPS routes a 53-foot rig like a sedan: into low bridges, tight turns and no-truck streets. Truck tools are often paid, account-walled or bundled with heavy ELD suites.</p><h4>Who it's for</h4><p>Truck drivers, owner-operators and small fleets, starting in NYC and the Northeast.</p><h4>How it makes money</h4><p>Free for drivers. Planned: optional fleet/dispatcher pro tools (pricing not set).</p></div>
@@ -360,10 +391,12 @@ html{scroll-padding-top:80px}
 <div><p class="kick rv">02 · RigRoute · Dispatch</p><h2 class="rv">Dispatch that keeps your truck loaded.</h2>
 <p class="vp rv">RigRoute Dispatch sits with the free truck-safe GPS. We find the loads, fight for the rate and handle the paperwork, so you just drive.</p>
 <ul class="feat rv"><li>Load sourcing matched to your lanes, equipment and schedule</li><li>Broker and shipper rate negotiation</li><li>Booking, appointments and daily schedules</li><li>Rate cons, BOLs, proof of delivery, and invoicing or factoring paperwork</li></ul>
+<ul class="feat feat-short"><li>Loads matched to your lanes</li><li>Rate agreed before you roll</li><li>You approve every load</li></ul>
 <ul class="terms rv" aria-label="Dispatch terms"><li>5% of linehaul only</li><li>No forced dispatch</li><li>No upfront fees</li><li>No lock-in contract</li><li>You approve every load before booking</li></ul>
 <p class="who rv"><b>For:</b> owner-operators and small fleets running their own authority. The GPS stays free if you never take a dispatched load.</p>
 <div class="cta rv"><a class="btn cbtn" href="#get-dispatched">Get dispatched →</a><a class="btn b2" href="https://ace9x.github.io/truckers-gps/">Open free RigRoute GPS →</a></div>
-<p class="call rv">Or call <a href="tel:+19175734181">917-573-4181</a></p></div>
+<p class="call rv">Or call <a href="tel:+19175734181">917-573-4181</a></p>
+<details class="phone-more"><summary>Details</summary><p>5% of linehaul only. No forced dispatch. No upfront fees. No lock-in. You approve every load before booking.</p><p><b>For:</b> owner-operators and small fleets running their own authority. The GPS stays free if you never take a dispatched load.</p><p><a href="https://ace9x.github.io/truckers-gps/">Open free RigRoute GPS →</a> · <a href="tel:+19175734181">917-573-4181</a></p></details></div>
 <div class="vis rv"><div class="flow" aria-label="How RigRoute Dispatch works">
 <div class="step"><i>1</i><div><b>Tell us your truck and lanes</b><span>Equipment, home base, where you want to run</span></div></div>
 <div class="step"><i>2</i><div><b>We find and negotiate loads</b><span>Brokers and shippers, rate agreed before you roll</span></div></div>
@@ -447,8 +480,10 @@ html{scroll-padding-top:80px}
 <div><p class="kick rv">03 · Car Service app · White-label</p><h2 class="rv">Your base's own branded app.</h2>
 <p class="vp rv">Rider app, driver app and dispatch console under your base's name and colors, with upfront fares and real human dispatch.</p>
 <ul class="feat rv"><li>Rider app: GPS pickup, upfront locked fare, live car on the map, ride PIN, receipts and ratings</li><li>Driver app: ride offers with fare and $/mile before accepting, turn-by-turn navigation, airport queues, earnings</li><li>Dispatch console: live driver map, trip queue, one-tap assign and phone bookings</li><li>Your fares and rules: flat airport rates, no-surge option, English and Spanish, installs from the browser</li></ul>
+<ul class="feat feat-short"><li>Rider, driver, and dispatch apps</li><li>Upfront fares in your base’s name</li><li>Live demo ready to open</li></ul>
 <p class="who rv"><b>For:</b> car service and livery bases that want their own app instead of a marketplace. Launch client: <b>Rocapulco Supreme</b>.</p>
-<div class="cta rv"><a class="btn cbtn" href="https://ace9x.github.io/rocapulco-supreme-web/">See the live demo →</a><a class="btn b2" href="mailto:tuprimo6@gmail.com?subject=Branded%20app%20for%20my%20base">Get one for your base</a></div></div>
+<div class="cta rv"><a class="btn cbtn" href="https://ace9x.github.io/rocapulco-supreme-web/">See the live demo →</a><a class="btn b2" href="mailto:tuprimo6@gmail.com?subject=Branded%20app%20for%20my%20base">Get one for your base</a></div>
+<details class="phone-more"><summary>Details</summary><p><b>For:</b> car service and livery bases that want their own app instead of a marketplace. Launch client: Rocapulco Supreme.</p><p><a href="mailto:tuprimo6@gmail.com?subject=Branded%20app%20for%20my%20base">Get one for your base</a></p></details></div>
 <div class="vis rv"><div class="trio">
 <div class="ph2"><img src="img/rocap-rider.webp" width="420" height="908" loading="lazy" alt="Rocapulco Supreme rider app home screen with Book a ride button"></div>
 <div class="ph2"><img src="img/rocap-dispatch.webp" width="420" height="908" loading="lazy" alt="Rocapulco Dispatch Center with ride queue and assign buttons"></div>
@@ -463,8 +498,11 @@ html{scroll-padding-top:80px}
 <div><p class="kick rv">04 · EdgePro · In development</p><h2 class="rv">Sports research with discipline built in.</h2>
 <p class="vp rv">Live scores, odds context and a strict grade on every pick, in one fast screen.</p>
 <ul class="feat rv"><li>Live scores across MLB, NFL, NBA, NHL, WNBA, college and soccer</li><li>Odds context from public market data</li><li>Desk grade: a written, repeatable grading system for every pick</li><li>Bet tracker and record, so results are honest</li></ul>
+<ul class="feat feat-short"><li>Live scores and odds context</li><li>A written grade on every pick</li><li>Bet tracker and honest record</li></ul>
+<p class="phone-note">Research only, 21+. Not a sportsbook. Gambling problem? Call 1-800-GAMBLER.</p>
 <p class="who rv"><b>For:</b> adults 21+ who research sports. Research tools only, not a sportsbook. EdgePro never takes bets. Gambling problem? Call 1-800-GAMBLER.</p>
-<div class="cta rv"><a class="btn cbtn" href="mailto:tuprimo6@gmail.com?subject=EdgePro%20early%20access">Request early access →</a></div></div>
+<div class="cta rv"><a class="btn cbtn" href="mailto:tuprimo6@gmail.com?subject=EdgePro%20early%20access">Request early access →</a></div>
+<details class="phone-more"><summary>Details</summary><p><b>For:</b> adults 21+ who research sports. Research tools only, not a sportsbook. EdgePro never takes bets.</p></details></div>
 <div class="vis rv"><div class="ph2"><img src="img/edge.webp" width="420" height="917" loading="lazy" alt="EdgePro live scoreboard screen with NBA games"></div></div>
 </div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"><details class="bd rv"><summary>Full breakdown: EdgePro</summary><div class="bdg">
 <div><h4>Problem</h4><p>Sports bettors track picks across scattered apps and spreadsheets, and rarely grade themselves honestly.</p><h4>Who it's for</h4><p>Adults 21+ who research sports. Research tools only, not a sportsbook.</p><h4>How it makes money</h4><p>Not stated yet.</p></div>
