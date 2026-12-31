@@ -1,6 +1,6 @@
 {
  "office": "Ace Apps",
- "updated": "Dec 30, 9:17 PM ET",
+ "updated": "Dec 30, 9:43 PM ET",
  "bots": [
   {
    "id": "manager",
@@ -8,15 +8,15 @@
    "role": "Manager",
    "color": "#e0a03a",
    "status": "working",
-   "task": "Coordinating site reviews and street realism work"
+   "task": "Coordinating street realism and site reviews"
   },
   {
    "id": "finishing-touches",
    "name": "Finishing Touches",
    "role": "",
    "color": "#14b8a6",
-   "status": "working",
-   "task": "Reviewing the truck route app redesign"
+   "status": "idle",
+   "task": "Done: truck route app review, one fix noted"
   },
   {
    "id": "game-creator",
